@@ -1,0 +1,159 @@
+{
+ "labels": 2960,
+ "drugs": 337,
+ "makers": 142,
+ "sources": {
+  "seller assumed maker": 597,
+  "named": 1764,
+  "unknown": 599
+ },
+ "top10_share": 0.5452631578947369,
+ "largest": [
+  {
+   "maker": "Fresenius Kabi",
+   "drugs": 162,
+   "named": 49
+  },
+  {
+   "maker": "Gland Pharma",
+   "drugs": 122,
+   "named": 121
+  },
+  {
+   "maker": "Eugia (Aurobindo)",
+   "drugs": 105,
+   "named": 105
+  },
+  {
+   "maker": "Hikma Farmaceutica (Portugal)",
+   "drugs": 80,
+   "named": 80
+  },
+  {
+   "maker": "Nanjing King-Friend",
+   "drugs": 61,
+   "named": 61
+  },
+  {
+   "maker": "Hospira (Pfizer)",
+   "drugs": 61,
+   "named": 2
+  },
+  {
+   "maker": "Amneal",
+   "drugs": 53,
+   "named": 53
+  },
+  {
+   "maker": "Hikma US",
+   "drugs": 48,
+   "named": 34
+  },
+  {
+   "maker": "Dr. Reddy's",
+   "drugs": 44,
+   "named": 11
+  },
+  {
+   "maker": "Mylan Laboratories India",
+   "drugs": 41,
+   "named": 41
+  },
+  {
+   "maker": "Caplin",
+   "drugs": 34,
+   "named": 21
+  },
+  {
+   "maker": "Baxter",
+   "drugs": 33,
+   "named": 17
+  },
+  {
+   "maker": "Aspiro/Hetero",
+   "drugs": 30,
+   "named": 30
+  },
+  {
+   "maker": "Zydus",
+   "drugs": 29,
+   "named": 24
+  }
+ ],
+ "one_seller": 66,
+ "two_sellers_known": 60,
+ "fewer_makers": 19,
+ "one_maker": 3,
+ "shortage_records": 825,
+ "short_drugs": 47,
+ "cluster": {
+  "ratio": 1.4020598912347981,
+  "p": 0.00029997000299970003,
+  "low": 0.8120037980124313,
+  "high": 1.2125923383652308
+ },
+ "cluster_without_largest": {
+  "ratio": 1.1392884673173154,
+  "p": 0.1615838416158384,
+  "low": 0.7525575196958414,
+  "high": 1.2857497484942297
+ },
+ "recalls_fda": {
+  "all": {
+   "events": 441,
+   "share": 0.10430839002267574,
+   "low": 0.07709750566893424,
+   "high": 0.13151927437641722,
+   "mean": 1.219954648526077,
+   "max": 13,
+   "drugs_in_multi": 0.26579925650557623
+  },
+  "process": {
+   "events": 159,
+   "share": 0.20754716981132076,
+   "low": 0.14465408805031446,
+   "high": 0.27044025157232704,
+   "mean": 1.4654088050314464,
+   "max": 13,
+   "drugs_in_multi": 0.4592274678111588
+  },
+  "product": {
+   "events": 282,
+   "share": 0.04609929078014184,
+   "low": 0.02127659574468085,
+   "high": 0.07446808510638298,
+   "mean": 1.0815602836879432,
+   "max": 10,
+   "drugs_in_multi": 0.1180327868852459
+  }
+ },
+ "recalls_merged": {
+  "all": {
+   "events": 380,
+   "share": 0.19473684210526315,
+   "low": 0.15526315789473685,
+   "high": 0.23684210526315788,
+   "mean": 1.3868421052631579,
+   "max": 13,
+   "drugs_in_multi": 0.41935483870967744
+  },
+  "process": {
+   "events": 144,
+   "share": 0.2569444444444444,
+   "low": 0.1875,
+   "high": 0.3333333333333333,
+   "mean": 1.5694444444444444,
+   "max": 13,
+   "drugs_in_multi": 0.5265486725663717
+  },
+  "product": {
+   "events": 236,
+   "share": 0.15677966101694915,
+   "low": 0.11016949152542373,
+   "high": 0.2033898305084746,
+   "mean": 1.2754237288135593,
+   "max": 10,
+   "drugs_in_multi": 0.3388704318936877
+  }
+ }
+}

@@ -1,0 +1,151 @@
+case,plan,budget_share_of_spend,plant_split_seed,unmet_percent,worst_5pct_years_percent,drugs_short_at_once,backup_capacity,drugs_on_backup,plants_upgraded
+base,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+base,joint,0.02,0,4.437,11.166,4.131,0.0,0,0
+base,"joint, sharing ignored",0.02,0,4.345,10.476,4.435,1.0,4,0
+base,one by one,0.02,0,4.411,11.144,4.212,0.0,0,0
+base,stock,0.02,0,4.38,11.122,4.218,0.0,0,0
+base,uniform,0.02,0,4.411,11.144,4.212,0.0,0,0
+base,joint,0.05,0,2.752,7.883,2.99,1.77,17,0
+base,"joint, sharing ignored",0.05,0,2.729,7.753,2.967,1.86,16,0
+base,"joint, worst years",0.05,0,2.908,7.461,3.196,2.6,13,0
+base,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+base,stock,0.05,0,3.579,9.97,3.272,0.0,0,0
+base,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+base,joint,0.1,0,1.125,4.859,1.172,3.56,34,0
+base,"joint, sharing ignored",0.1,0,1.148,5.068,1.122,3.53,37,0
+base,one by one,0.1,0,2.757,8.501,2.243,0.0,0,0
+base,stock,0.1,0,2.698,8.457,2.42,0.0,0,0
+base,uniform,0.1,0,2.757,8.501,2.243,0.0,0,0
+base,joint,0.15,0,0.358,2.794,0.328,6.43,39,0
+base,"joint, sharing ignored",0.15,0,0.391,3.164,0.354,4.92,39,0
+base,one by one,0.15,0,1.938,6.275,1.701,8.85,33,0
+base,stock,0.15,0,2.079,7.199,1.83,0.0,0,0
+base,uniform,0.15,0,2.189,7.447,1.656,0.0,0,0
+base,joint,0.18,0,0.236,2.218,0.206,6.05,39,0
+base,"joint, sharing ignored",0.18,0,0.278,2.66,0.245,4.57,39,0
+base,one by one,0.18,0,1.437,4.816,1.286,13.69,38,0
+base,stock,0.18,0,1.795,6.545,1.567,0.0,0,0
+base,uniform,0.18,0,1.928,6.935,1.409,0.0,0,0
+20 drugs per plant,none,0.0,0,5.542,14.74,5.498,0.0,0,0
+20 drugs per plant,joint,0.05,0,2.751,10.091,3.075,1.89,17,0
+20 drugs per plant,one by one,0.05,0,3.579,11.61,3.211,0.0,0,0
+20 drugs per plant,uniform,0.05,0,3.579,11.61,3.211,0.0,0,0
+"20 drugs per plant, all shared",joint,0.05,0,2.861,12.324,3.104,1.94,15,0
+"20 drugs per plant, all shared","joint, sharing ignored",0.05,0,2.873,12.485,3.102,1.86,16,0
+"20 drugs per plant, all shared",uniform,0.05,0,3.564,14.05,3.234,0.0,0,0
+4 drugs per plant,none,0.0,0,5.568,11.045,5.508,0.0,0,0
+4 drugs per plant,joint,0.05,0,2.709,6.842,2.915,1.74,18,0
+4 drugs per plant,one by one,0.05,0,3.614,8.734,3.238,0.0,0,0
+4 drugs per plant,uniform,0.05,0,3.614,8.734,3.238,0.0,0,0
+all stops shared,none,0.0,0,5.586,13.796,5.525,0.0,0,0
+all stops shared,joint,0.05,0,2.79,8.68,3.029,1.88,15,0
+all stops shared,"joint, sharing ignored",0.05,0,2.782,8.758,3.015,1.86,16,0
+all stops shared,one by one,0.05,0,3.626,11.225,3.246,0.0,0,0
+all stops shared,uniform,0.05,0,3.626,11.225,3.246,0.0,0,0
+backup in 1 month,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+backup in 1 month,joint,0.05,0,2.511,7.557,2.864,1.95,18,0
+backup in 1 month,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup in 1 month,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup in 12 months,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+backup in 12 months,joint,0.05,0,3.536,9.491,3.418,1.0,9,0
+backup in 12 months,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup in 12 months,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup in 12 months,joint,0.1,0,2.332,7.13,2.198,2.04,20,0
+backup in 12 months,uniform,0.1,0,2.757,8.501,2.243,0.0,0,0
+backup in 12 months,uniform,0.18,0,1.928,6.935,1.409,0.0,0,0
+backup in 6 months,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+backup in 6 months,joint,0.05,0,3.089,8.146,3.298,1.95,14,0
+backup in 6 months,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup in 6 months,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup in 6 months,joint,0.1,0,1.662,5.835,1.644,3.07,31,0
+backup in 6 months,uniform,0.1,0,2.757,8.501,2.243,0.0,0,0
+backup in 6 months,uniform,0.18,0,1.928,6.935,1.409,0.0,0,0
+backup line x0.5,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+backup line x0.5,joint,0.05,0,2.503,7.232,2.715,2.3,19,0
+backup line x0.5,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup line x0.5,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup line x2,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+backup line x2,joint,0.05,0,3.162,8.989,3.465,1.17,16,0
+backup line x2,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup line x2,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup line x2,joint,0.1,0,1.543,6.158,1.559,2.03,27,0
+backup line x2,uniform,0.1,0,2.757,8.501,2.243,0.0,0,0
+backup line x2,uniform,0.18,0,1.928,6.935,1.409,0.0,0,0
+backup line x4,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+backup line x4,joint,0.05,0,3.582,9.957,3.274,0.0,0,0
+backup line x4,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup line x4,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup line x4,joint,0.1,0,2.01,7.312,2.084,1.46,23,0
+backup line x4,uniform,0.1,0,2.757,8.501,2.243,0.0,0,0
+backup line x4,uniform,0.18,0,1.928,6.935,1.409,0.0,0,0
+backup never fails,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+backup never fails,joint,0.05,0,2.539,7.314,2.87,1.9,16,0
+backup never fails,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+backup never fails,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+equal market shares,none,0.0,0,4.637,10.092,4.694,0.0,0,0
+equal market shares,joint,0.05,0,1.724,5.456,1.837,1.75,16,0
+equal market shares,one by one,0.05,0,2.765,7.82,2.541,0.0,0,0
+equal market shares,uniform,0.05,0,2.765,7.82,2.541,0.0,0,0
+equal market shares,joint,0.1,0,0.523,3.121,0.602,3.34,28,0
+equal market shares,uniform,0.1,0,2.087,6.8,1.699,0.0,0,0
+equal market shares,uniform,0.18,0,1.473,5.721,1.07,0.0,0,0
+holding cost 20 %,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+holding cost 20 %,joint,0.05,0,2.393,7.308,2.586,1.65,15,0
+holding cost 20 %,one by one,0.05,0,2.896,8.753,2.382,0.0,0,0
+holding cost 20 %,uniform,0.05,0,2.896,8.753,2.382,0.0,0,0
+no shared stops,none,0.0,0,5.442,10.194,5.374,0.0,0,0
+no shared stops,joint,0.05,0,2.589,5.923,2.835,1.86,16,0
+no shared stops,one by one,0.05,0,3.499,7.978,3.126,0.0,0,0
+no shared stops,uniform,0.05,0,3.499,7.978,3.126,0.0,0,0
+no surge,none,0.0,0,10.031,18.097,10.96,0.0,0,0
+no surge,joint,0.05,0,5.629,12.9,5.441,2.19,19,0
+no surge,one by one,0.05,0,7.043,15.077,7.448,0.0,0,0
+no surge,uniform,0.05,0,7.043,15.077,7.448,0.0,0,0
+no surge,joint,0.1,0,2.163,7.929,2.077,4.71,37,0
+no surge,uniform,0.1,0,5.67,13.377,5.791,0.0,0,0
+no surge,uniform,0.18,0,4.251,11.246,4.2,0.0,0,0
+ordinary drugs need 3 lines,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+ordinary drugs need 3 lines,joint,0.05,0,2.926,7.921,3.212,2.39,13,0
+ordinary drugs need 3 lines,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+ordinary drugs need 3 lines,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+ordinary drugs need 3 lines,joint,0.1,0,1.272,4.529,1.334,4.76,33,0
+ordinary drugs need 3 lines,uniform,0.1,0,2.757,8.501,2.243,0.0,0,0
+ordinary drugs need 3 lines,uniform,0.18,0,1.928,6.935,1.409,0.0,0,0
+plant split 1,joint,0.05,1,2.742,7.782,3.036,1.67,16,0
+plant split 1,uniform,0.05,1,3.592,9.661,3.231,0.0,0,0
+plant split 2,joint,0.05,2,2.719,7.802,2.958,1.78,17,0
+plant split 2,uniform,0.05,2,3.598,9.755,3.226,0.0,0,0
+qualification x3,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+qualification x3,joint,0.05,0,3.578,9.969,3.239,0.0,0,0
+qualification x3,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+qualification x3,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+qualification x3,joint,0.1,0,2.484,7.02,2.656,2.01,10,0
+qualification x3,uniform,0.1,0,2.757,8.501,2.243,0.0,0,0
+qualification x3,uniform,0.18,0,1.928,6.935,1.409,0.0,0,0
+repairs 6.4 months,none,0.0,0,2.987,8.197,3.051,0.0,0,0
+repairs 6.4 months,joint,0.05,0,1.146,4.612,1.253,1.0,9,0
+repairs 6.4 months,one by one,0.05,0,1.3,5.392,1.097,0.0,0,0
+repairs 6.4 months,uniform,0.05,0,1.3,5.392,1.097,0.0,0,0
+repairs 6.4 months,joint,0.1,0,0.375,2.399,0.424,2.46,26,0
+repairs 6.4 months,uniform,0.1,0,0.799,4.085,0.561,0.0,0,0
+repairs 6.4 months,uniform,0.18,0,0.427,3.019,0.251,0.0,0,0
+smallest line 2 drugs,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+smallest line 2 drugs,joint,0.05,0,2.774,7.764,3.121,2.0,18,0
+smallest line 2 drugs,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+smallest line 2 drugs,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+surge 40 %,none,0.0,0,3.925,9.787,3.457,0.0,0,0
+surge 40 %,joint,0.05,0,1.722,5.521,1.872,1.72,15,0
+surge 40 %,one by one,0.05,0,2.548,7.802,1.992,0.0,0,0
+surge 40 %,uniform,0.05,0,2.548,7.802,1.992,0.0,0,0
+upgrade cost 0.5 %,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+upgrade cost 0.5 %,joint,0.05,0,2.389,6.81,2.645,1.66,18,66
+upgrade cost 0.5 %,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+upgrade cost 0.5 %,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+upgrade cost 1 %,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+upgrade cost 1 %,joint,0.05,0,2.577,7.13,2.886,1.62,18,26
+upgrade cost 1 %,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+upgrade cost 1 %,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0
+upgrade cost 2 %,none,0.0,0,5.578,12.54,5.524,0.0,0,0
+upgrade cost 2 %,joint,0.05,0,2.754,7.562,3.028,2.25,17,0
+upgrade cost 2 %,one by one,0.05,0,3.603,9.95,3.234,0.0,0,0
+upgrade cost 2 %,uniform,0.05,0,3.603,9.95,3.234,0.0,0,0

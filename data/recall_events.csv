@@ -1,0 +1,442 @@
+event_id,first_date,firm,process_wide,n_drugs,drugs
+69327,2014-04-18,Hospira Inc.,0,1,lidocaine
+68764,2014-07-10,Hospira Inc.,1,1,lactated ringer's dextrose
+69567,2014-10-16,Hospira Inc.,0,1,lidocaine
+70064,2014-12-03,Hospira Inc.,0,1,mitoxantrone
+69962,2014-12-04,Baxter Healthcare Corp,0,1,sodium chloride
+70174,2014-12-22,Hospira Inc.,1,1,sodium chloride
+70057,2014-12-23,Baxter Healthcare Corp.,1,1,fluconazole
+70179,2014-12-23,Hospira Inc.,0,1,propofol
+70123,2014-12-31,Valeant Pharmaceuticals North America LLC,1,1,virazole (ribavirin inhalation
+70303,2015-01-20,Hospira Inc.,0,1,sodium chloride
+70375,2015-01-23,Mylan Institutional LLC,0,1,nicardipine
+70515,2015-01-23,Hospira Inc.,0,1,ketorolac inj.
+70548,2015-02-16,West-Ward Pharmaceutical Corporation,0,1,fentanyl inj.
+70564,2015-02-18,Mylan Institutional LLC,1,1,haloperidol
+70600,2015-02-23,Sagent Pharmaceuticals Inc,1,1,atracurium
+70592,2015-02-25,"Heritage Pharmaceuticals, Inc.",1,2,colistimethate; rifampin
+70818,2015-03-05,Hospira Inc.,0,1,sodium chloride
+70642,2015-03-05,Hospira Inc.,1,1,dextrose
+70752,2015-03-09,Navinta LLC,1,1,fomepizole
+70991,2015-03-18,Mylan Institutional LLC,0,1,carboplatin
+70770,2015-03-18,Baxter Healthcare Corp.,1,2,dextrose; sodium chloride
+70936,2015-03-18,Mylan Institutional LLC,0,1,methotrexate
+71004,2015-03-23,Mylan Institutional LLC,0,1,gemcitabine
+70695,2015-03-23,Baxter Healthcare Corp,1,2,clinimix e sulfite- ( amino-acid with el; sodium chloride
+70925,2015-04-07,Hospira Inc.,1,1,sodium chloride
+71002,2015-04-13,Hospira Inc.,0,1,ketorolac inj.
+71079,2015-04-23,Mylan Institutional LLC,0,1,cytarabine
+71377,2015-04-23,Hospira Inc.,0,1,bupivacaine inj.
+71133,2015-04-24,Cipla Limited,0,1,levalbuterol inhalation
+71128,2015-04-28,Teva Pharmaceuticals USA,0,1,adrucil (fluorouracil
+71378,2015-05-13,West-Ward Pharmaceutical Corp.,0,1,fentanyl inj.
+71382,2015-05-19,Hospira Inc.,0,1,magnesium sulfate
+71356,2015-06-03,Baxter Healthcare Corp,0,1,heparin
+71409,2015-06-04,"Fresenius Kabi USA, LLC",0,1,rifampin
+71681,2015-06-30,Hospira Inc.,0,1,ketorolac inj.
+71629,2015-07-02,Hospira Inc.,1,1,sodium chloride
+71627,2015-07-02,Baxter Healthcare Corp.,1,1,sodium chloride
+71749,2015-07-17,Baxter Healthcare Corp.,0,1,sodium chloride
+71799,2015-07-24,Teva Pharmaceuticals USA,0,1,adrucil (fluorouracil
+71939,2015-08-20,Hospira Inc.,0,1,ketamine
+72099,2015-08-21,Nephron Pharmaceuticals Corp.,1,1,ipratropium mg albuterol mg inhalation
+72072,2015-08-25,"Hospira, Inc.",0,1,lidocaine
+72060,2015-09-02,Baxter Healthcare Corporation,1,1,sodium chloride
+72181,2015-09-09,Ferring Pharmaceuticals Inc,0,1,bravelle iu (urofollitropin
+72432,2015-09-29,Hospira Inc.,0,1,amidate (etomidate
+72816,2015-12-15,Baxter Healthcare Corp.,0,2,dextrose; sodium chloride
+73118,2016-01-21,Baxter Healthcare Corp.,1,3,clinimix e sulfite- ( amino acid with el; metronidazole; sodium chloride
+73301,2016-02-16,Genzyme Corporation,0,1,thyrogen (thyrotropin alfa
+73434,2016-03-01,Sagent Pharmaceuticals Inc,0,1,fluconazole
+73527,2016-03-03,"Dr. Reddy's Laboratories, Inc.",1,1,zoledronic acid
+73472,2016-03-08,Hospira Inc.,0,2,dextrose; potassium chloride
+73455,2016-03-09,Teva Pharmaceuticals USA,0,1,amikacin
+73647,2016-03-15,Hospira Inc.,0,1,quelicin
+73653,2016-03-18,Hospira Inc.,0,1,sodium bicarbonate
+73855,2016-03-23,Hospira Inc.,0,1,magnesium sulfate inj.
+73681,2016-03-23,Hospira Inc.,0,1,magnesium sulfate inj.
+73652,2016-04-07,"Fresenius Kabi USA, LLC",0,1,haloperidol
+73935,2016-04-25,"Fresenius Kabi USA, LLC",0,1,sensorcaine- mpf (bupivacaine hci
+74180,2016-04-27,Teva North America,1,1,linezolid
+73811,2016-05-04,"Fresenius Kabi USA, LLC",0,1,octreotide
+73992,2016-05-06,Hospira Inc.,0,1,vancomycin
+74514,2016-05-31,Teva North America,0,1,mitoxantrone
+74373,2016-06-13,Sagent Pharmaceuticals Inc,0,1,oxacillin
+74497,2016-06-17,Teva North America,1,4,argatroban; eptifibatide; linezolid; ondansetron
+74399,2016-06-23,Hospira Inc.,0,1,diazepam
+74720,2016-06-29,Hospira Inc.,0,1,lidocaine hcl dextrose
+74816,2016-07-29,Teva Pharmaceuticals USA,1,1,amikacin
+74925,2016-08-04,"Hospira Inc., A Pfizer Company",0,1,bupivacaine inj.
+74707,2016-08-15,Hospira Inc.,0,1,dobutamine
+75032,2016-08-24,Sandoz Inc,1,2,ephedrine; phenylephrine hci
+75236,2016-09-13,Teva Pharmaceuticals USA,0,1,mitoxantrone
+75156,2016-09-16,"Hospira Inc., A Pfizer Company",1,1,marcaine
+75619,2016-11-01,Hospira Inc.,1,1,fentanyl
+75654,2016-11-09,Sandoz Inc,1,1,l-cysteine
+75784,2016-11-17,West-Ward Pharmaceuticals Corp.,0,1,sodium ferric gluconate complex sucrose
+75871,2016-11-22,Pfizer Inc.,0,1,protonix i.v.
+75831,2016-12-06,Baxter Healthcare Corporation,1,1,fluconazole
+76001,2016-12-16,"Fresenius Kabi USA, LLC",0,1,midazolam
+76229,2017-01-12,Actavis Inc,0,1,albuterol inhalation
+76284,2017-01-24,"Hospira Inc., A Pfizer Company",0,1,vancomycin
+76410,2017-02-08,X-Gen Pharmaceuticals Inc.,0,1,ibuprofen lysine
+76460,2017-02-10,"Hospira Inc., A Pfizer Company",1,1,metronidazole
+76542,2017-02-22,"Endo Pharmaceuticals, Inc.",1,1,edex (alprostadil
+76733,2017-03-10,Claris Lifesciences Inc,1,4,ciprofloxacin dextrose; fluconazole; levofloxacin; metronidazole
+76742,2017-03-15,"Sun Pharmaceutical Industries, Inc.",0,1,testosterone cypionate
+76728,2017-03-16,"Fresenius Kabi USA, LLC",0,1,fluphenazine
+77111,2017-04-21,Hospira Inc.,0,1,infant dextrose
+77169,2017-04-28,PAR Sterile Products LLC,0,1,buprenorphine hci
+77247,2017-05-15,Baxter Healthcare Corporation,1,2,fluconazole; milrinone
+77288,2017-05-18,"Hospira Inc., A Pfizer Company",1,1,levophed norepinephrine
+77433,2017-05-18,Lantheus MI Radipharmaceuticals Inc.,0,1,fludeoxyglucose f
+77533,2017-06-15,Hospira a Pfizer Company,1,2,neut bicarbonate additive ml; succinylcholine
+77545,2017-06-16,"Alvogen, Inc",1,1,clindamycin
+77678,2017-07-06,Baxter Healthcare Corporation,1,1,sodium chloride
+77687,2017-07-06,"Hospira Inc., A Pfizer Company",0,1,argatroban
+77676,2017-07-06,Baxter Healthcare Corporation,1,2,dextrose; sodium chloride
+77832,2017-07-25,Teva Pharmaceuticals USA,0,1,albuterol inhalation
+77836,2017-07-26,"HOSPIRA INC, LAKE FOREST",0,1,hydromorphone
+77824,2017-07-26,ICU Medical Inc,0,1,sodium chloride
+77988,2017-08-15,"Amphastar Pharmaceuticals, Inc.",0,1,ketorolac
+77956,2017-08-22,Pfizer Inc.,1,2,hydromorphone hcl; levophed
+78000,2017-08-30,Pfizer Inc.,0,1,vancomycin
+78035,2017-08-31,Amneal Pharmaceuticals LLC,0,1,fosphenytoin
+78110,2017-09-13,"Amgen, Inc.",0,1,procrit
+78415,2017-11-06,West-Ward Pharmaceuticals Corp.,0,1,dexamethasone
+78446,2017-11-06,Claris Lifesciences Inc,0,1,ciprofloxacin dextrose
+78531,2017-11-10,Baxter Healthcare Corporation,0,1,nexterone premixed
+79501,2017-11-13,"Fresenius Medical Care Renal Therapies Group, LLC",1,1,sodium chloride
+78696,2017-12-04,AuroMedics Pharma LLC,0,1,pantoprazole
+79610,2017-12-15,Amneal Pharmaceuticals,0,1,fosphenytoin
+78800,2017-12-20,AuroMedics Pharma LLC,0,1,linezolid
+78847,2018-01-02,Aurobindo Pharma Ltd.,0,1,ampicillin sulbactam
+78932,2018-01-12,AuroMedics Pharma LLC,0,1,levofloxacin
+78949,2018-01-16,"Fresenius Kabi USA, LLC",0,1,vecuronium
+78947,2018-01-16,"Sun Pharmaceutical Industries, Inc.",1,1,doxorubicin liposome
+79114,2018-02-07,Pfizer Inc.,1,1,hydromorphone
+79238,2018-02-20,Hospira Inc. A Pfizer Company,0,1,labetalol
+79310,2018-03-02,"Renaissance Lakewood, LLC",0,1,flucanazole
+79419,2018-03-05,Sagent Pharmaceuticals Inc,0,1,methylprednisolone
+79729,2018-03-05,"InvaGen Pharmaceuticals, Inc.",0,1,decitabine
+79772,2018-03-27,AuroMedics Pharma LLC,1,3,levetiracetam; levofloxacin; linezolid
+79976,2018-04-13,Septodont Inc.,0,1,oraverse
+79964,2018-04-27,Sanofi-Aventis U.S. LLC,0,1,docetaxel
+79996,2018-05-01,AuroMedics Pharma LLC,0,1,ampicillin sulbactam
+79995,2018-05-01,AuroMedics Pharma LLC,0,1,piperacillin tazobactam
+80063,2018-05-08,Apotex Inc.,0,1,piperacillin tazobactam
+80213,2018-05-31,ICU Medical Inc,1,2,dextrose; sodium chloride
+80167,2018-06-04,"HOSPIRA INC, LAKE FOREST",0,1,naloxone
+80428,2018-06-06,"Pharmalucence, Inc.",1,1,kit the preparation of technetium tc med
+80399,2018-06-28,PFIZER,0,1,daptomycin
+80390,2018-07-02,AuroMedics Pharma LLC,0,1,piperacillin tazobactam
+80442,2018-07-11,"Renaissance Lakewood, LLC",0,1,fluconazole
+80485,2018-07-12,"Sun Pharmaceutical Industries, Inc.",0,1,testosterone cypionate
+80653,2018-08-01,Baxter Healthcare Corporation,0,1,levofloxacin
+80881,2018-08-21,Baxter Healthcare Corporation,1,1,sodium chloride
+80923,2018-08-28,Pfizer Inc.,0,1,argatroban
+80976,2018-09-06,Baxter Healthcare Corporation,1,1,sodium chloride
+81012,2018-09-12,"Dr. Reddy's Laboratories, Inc.",0,1,zoledronic acid
+81050,2018-09-19,Pfizer Inc.,1,1,elelyso
+81311,2018-09-20,Pfizer Inc.,1,1,meropenem
+80987,2018-09-25,Baxter Healthcare Corporation,0,1,levofloxacin
+81120,2018-09-27,Teva Pharmaceuticals USA,0,1,alprostadil
+81199,2018-10-08,ICU Medical Inc,1,2,dextrose; sodium chloride
+81276,2018-10-15,"Heritage Pharmaceuticals, Inc.",1,1,cidofovir
+81691,2018-10-29,GE Healthcare Inc. Life Sciences,1,1,omnipaque
+81896,2019-01-02,"Heritage Pharmaceuticals, Inc.",1,1,cidofovir
+81891,2019-01-03,"Sun Pharmaceutical Industries, Inc.",0,1,vecuronium
+82210,2019-02-01,Mylan Institutional Inc,0,1,levoleucovorin
+82048,2019-02-04,ICU Medical Inc,1,1,sodium chloride
+82198,2019-02-15,"Heritage Pharmaceuticals, Inc.",0,1,etomidate
+82323,2019-03-06,"Dr. Reddy's Laboratories, Inc.",1,1,docetaxel
+82397,2019-03-11,"Iso-Tex Diagnostics, Inc",1,1,volumex
+82386,2019-03-15,Pfizer Inc.,0,1,clindamycin
+82362,2019-03-15,Pfizer Inc.,0,1,sodium bicarbonate
+82463,2019-03-22,"InvaGen Pharmaceuticals, Inc.",0,1,testosterone cypionate
+82567,2019-03-26,Medi-Physics Inc. dba GE Healthcare,0,1,thallous ti
+82496,2019-03-28,Aurobindo Pharma USA Inc.,0,1,lidocaine
+82652,2019-04-15,"Iso-Tex Diagnostics, Inc",1,1,volumex
+82660,2019-04-25,US Worldmeds LLC,0,1,revonto (dantrolene
+82741,2019-04-30,Sagent Pharmaceuticals Inc,1,1,ketorolac
+82918,2019-05-21,"Heritage Pharmaceuticals, Inc.",1,2,amikacin; prochlorperazine
+82915,2019-05-22,"Fresenius Kabi USA, LLC",0,1,ondansetron
+83234,2019-06-28,"Fresenius Kabi USA, LLC",0,1,fluorouracil
+83280,2019-07-08,"Piramal Critical Care, Inc.",0,1,gablofen (baclofen
+83267,2019-07-09,Pfizer Inc.,1,1,milrinone
+83340,2019-07-18,Baxter Healthcare Corporation,1,1,sodium chloride
+83699,2019-09-06,Pfizer Inc.,1,1,bacteriostatic water
+83947,2019-10-02,Pfizer Inc.,1,1,lmd
+83914,2019-10-07,Mylan Laboratories Limited (Sterile Products Division),0,1,rifampin
+84011,2019-10-09,Ingenus Pharmaceuticals Llc,0,1,leucovorin
+84144,2019-10-25,ICU Medical Inc,0,2,lactated ringer's; sodium chloride
+84240,2019-11-11,AuroMedics Pharma LLC,0,1,amiodarone
+84241,2019-11-11,AuroMedics Pharma LLC,0,1,lidocaine
+84311,2019-11-21,"Pacira Pharmaceuticals, Inc.",0,1,exparel
+84534,2019-12-17,Hikma Pharmaceuticals USA Inc.,0,1,ketorolac
+84685,2020-01-10,"Advanced Accelerator Applications USA, Inc.",0,1,netspot
+84672,2020-01-14,"Sun Pharmaceutical Industries, Inc.",1,1,testosterone cypionate
+84848,2020-01-31,Zydus Pharmaceuticals USA Inc,1,1,ethacrynate
+84833,2020-02-03,Pfizer Inc.,1,1,fentanyl inj.
+84927,2020-02-07,AuroMedics Pharma LLC,0,1,glycopyrrolate
+85054,2020-02-24,"Breckenridge Pharmaceutical, Inc",0,1,zoledronic acid
+85067,2020-02-27,Pfizer Inc.,1,1,elelyso
+85146,2020-03-05,Teva Pharmaceuticals USA,1,1,epinephrine
+85226,2020-03-19,Jubilant Draximage Inc,0,1,draximage dtpa (kit the preparation of t
+85504,2020-04-20,"Fresenius Kabi USA, LLC",0,1,ketorolac
+85624,2020-05-05,Mylan Institutional LLC,0,1,aloprim
+85625,2020-05-08,ICU Medical Inc,0,1,lactated ringer's
+85754,2020-05-29,Pfizer Inc.,0,1,unasyn
+85938,2020-06-29,"EMD Serono, Inc.",1,1,cetrotide (cetrorelix
+85956,2020-07-07,Mylan Institutional LLC,0,1,daptomycin
+86074,2020-07-20,Pfizer Inc.,1,1,fentanyl inj.
+86066,2020-07-21,Ferring Pharmaceuticals Inc,0,1,desmopressin nasal spray mcg/ ml
+86095,2020-07-22,"Fresenius Kabi USA, LLC",0,1,dexmedetomidine hcl
+86219,2020-08-10,Sanofi-Aventis U.S. LLC,0,1,elitek
+86243,2020-08-14,Hikma Pharmaceuticals USA Inc.,0,1,buprenorphine hcl
+86392,2020-09-16,Arbor Pharmaceuticals Inc.,0,1,nymalize oral
+86529,2020-10-07,Baxter Healthcare Corporation,0,1,bupivacaine
+86685,2020-11-03,Hikma Pharmaceuticals USA Inc.,0,1,sodium chloride
+86765,2020-11-17,"Fresenius Kabi USA, LLC",0,1,doxorubicin
+86766,2020-11-17,"Fresenius Kabi USA, LLC",0,1,dexmedetomidine hcl
+87363,2020-11-19,Areva Pharmaceuticals Inc,1,1,irinotecan
+86948,2020-12-07,Hikma Pharmaceuticals USA Inc.,0,1,sodium chloride
+86749,2020-12-08,Shilpa Medicare Limited,1,3,azacitidine; busulfan; docetaxel
+86964,2020-12-10,"Fresenius Kabi USA, LLC",0,1,sensorcaine-mpf (bupivacaine hcl epineph
+86969,2020-12-14,CIPLA,1,1,azacitidine
+87005,2020-12-17,"Fresenius Kabi USA, LLC",0,1,ketorolac
+87018,2020-12-21,Merck Sharp & Dohme,1,1,zerbaxa per
+87082,2020-12-23,"Fresenius Kabi USA, LLC",0,1,ketorolac
+87260,2021-02-05,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,pantoprazole
+87298,2021-02-10,Teva Pharmaceuticals USA,1,9,dacarbazine; desmopressin; epoprostenol; leucovorin; methyiprednisolone; metoclopramide; sterile diluent epoprostenol; toposar (etoposide; vecuronium
+87330,2021-02-15,Teva Pharmaceuticals USA,0,1,metoclopramide
+87384,2021-02-17,The General Hospital Corporation,1,1,fludeoxyglucose f
+87364,2021-02-18,Zydus Pharmaceuticals (USA) Inc,0,1,acyclovir
+87349,2021-02-22,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,cequa
+87382,2021-03-02,Ferring Pharmaceuticals Inc,0,1,menopur iu
+87452,2021-03-04,Teva Pharmaceuticals USA,0,1,romidepsin
+87492,2021-03-11,Sagent Pharmaceuticals Inc,1,1,phenylephrine hcl
+87545,2021-03-15,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,ganirelix
+87875,2021-04-26,Teva Pharmaceuticals USA,1,4,haloperidol; leucovorin; methylprednisolone; metoclopramide
+87831,2021-05-03,Pfizer Inc.,0,1,sterile water inj.
+87922,2021-05-07,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,cequa
+88154,2021-06-18,Teva Pharmaceuticals USA,0,1,topotecan
+88164,2021-06-23,Partner Therapeutics Inc,0,1,leukine
+88194,2021-06-25,Fresenius Kabi USA LLC,0,1,xylocaine-mpf with epinephrine :
+88193,2021-06-29,Eli Lilly & Company,1,1,zyprexa intramuscular
+88442,2021-07-29,Teva Pharmaceuticals USA,1,13,adenosine; alprostadil; amikacin; daunorubicin; epoprostenol; haloperidol; idarubicin; leucovorin; methylprednisolone; metoclopramide; norepinephrine; octreotide; vecuronium
+88489,2021-07-30,"Custopharm, Inc.",1,1,fludarabine
+88591,2021-08-27,"Glenmark Pharmaceuticals Inc., USA",1,2,arformoterol inhalation mcg*/ ml oral in; fulvestrant
+88620,2021-09-03,ICU Medical Inc,0,1,aminosyn ii an amino acid
+88619,2021-09-03,Meitheal Pharmaceuticals Inc,0,1,glycopyrrolate
+88698,2021-09-17,Fresenius Kabi USA LLC,1,1,morphine
+88764,2021-09-24,Eli Lilly & Company,0,1,glucagon emergency kit low blood sugar
+88867,2021-10-19,MERCK SHARP & DOHME CORP,0,1,cubicin (daptomycin
+89016,2021-11-09,PAR Sterile Products LLC,0,1,buprenorphine hcl
+89100,2021-11-30,Pfizer Inc.,1,1,dextrose
+89153,2021-12-03,"Gilead Sciences, Inc.",0,1,veklury
+89326,2021-12-31,Teva Pharmaceuticals USA,1,2,methylprednisolone; norepinephrine
+89402,2022-01-11,Exela Pharma Sciences LLC,1,1,sodium bicarbonate
+89447,2022-01-19,"Dr. Reddy's Laboratories, Inc.",0,2,azacitidine; bortezomib
+89457,2022-01-26,AuroMedics Pharma LLC,0,1,polymyxin b
+89665,2022-02-25,"B. Braun Medical, Inc.",1,1,sodium chloride
+89725,2022-03-04,"Fresenius Kabi USA, LLC",0,1,sodium acetate
+89885,2022-03-18,"Advanced Accelerator Applications USA, Inc.",0,1,netspot (kit the preparation of ga dotat
+89876,2022-03-29,Teva Pharmaceuticals USA Inc,0,1,idarubicin
+89917,2022-04-01,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,cequa
+89941,2022-04-05,Aurobindo Pharma USA Inc.,0,1,cyanocobalamin
+89910,2022-04-07,Mylan Pharmaceuticals Inc,0,1,rifampin
+90003,2022-04-12,American Health Packaging,0,1,cyanocobalamin
+90151,2022-05-06,SUN PHARMACEUTICAL INDUSTRIES INC,1,1,medroxyprogesterone
+90176,2022-05-10,Novartis Pharmaceuticals Corporation,0,2,xiidra; xiidra professional sample
+90239,2022-05-18,Teva Pharmaceuticals USA Inc,0,1,alprostadil
+90412,2022-06-03,SUN PHARMACEUTICAL INDUSTRIES INC,1,1,testosterone cypionate
+90361,2022-06-03,SUN PHARMACEUTICAL INDUSTRIES INC,1,1,testosterone cypionate
+90391,2022-06-10,SUN PHARMACEUTICAL INDUSTRIES INC,1,1,testosterone cypionate
+90455,2022-06-16,Jubilant Draximage Inc,1,1,draximage maa mg per
+90451,2022-06-21,SUN PHARMACEUTICAL INDUSTRIES INC,1,1,testosterone cypionate
+90583,2022-07-11,Hikma Pharmaceuticals USA Inc.,0,2,ativan; lorazepam
+90581,2022-07-13,Pfizer Inc.,0,1,propofol
+90618,2022-07-15,Zydus Pharmaceuticals (USA) Inc,0,1,fulvestrant
+90594,2022-07-22,Teva Pharmaceuticals USA Inc,0,1,azacitidine
+90677,2022-07-27,Amerisource Health Services LLC,0,1,azacitidine
+90785,2022-08-22,Pfizer Inc.,0,1,propofol
+90868,2022-09-14,"Dr. Reddy's Laboratories, Inc.",0,1,phytonadione
+90864,2022-09-15,CIPLA,1,1,budesonide inhalation
+90886,2022-09-21,Viatris Inc,0,1,ampicillin
+90897,2022-09-26,AuroMedics Pharma LLC,0,1,tranexamic acid
+90896,2022-09-26,AuroMedics Pharma LLC,0,1,acyclovir
+90903,2022-09-27,Pfizer Inc.,0,1,aminophylline
+90920,2022-09-29,CIPLA,1,1,arformoterol inhalation
+90925,2022-09-30,AuroMedics Pharma LLC,0,1,fondaparinux
+90956,2022-10-04,Exela Pharma Sciences LLC,0,1,sodium bicarbonate
+90974,2022-10-07,Viatris Inc,0,1,octreotide
+90997,2022-10-11,"Fresenius Medical Care Holdings, Inc.",1,1,sodium chloride
+91019,2022-10-13,Aadi Bioscience,0,1,fyarro (sirolimus protein-bound particle
+91113,2022-11-09,ICU Medical Inc,1,1,sodium chloride
+91198,2022-11-22,"Fresenius Kabi USA, LLC",0,2,sensorcaine (bupivacaine hcl epinephrine; sensorcaine-mpf (bupivacaine hcl epineph
+91226,2022-11-22,"Fresenius Medical Care Holdings, Inc.",1,1,sodium chloride
+91194,2022-11-25,"B. Braun Medical, Inc.",1,1,sodium chloride
+91197,2022-11-28,Exela Pharma Sciences LLC,0,1,sodium bicarbonate
+91346,2022-12-22,Pfizer Inc.,0,1,vancomycin
+91406,2022-12-28,Eugia US LLC,0,1,acyclovir
+91379,2022-12-29,Pfizer Inc.,1,1,heparin
+91657,2023-02-07,"Accord Healthcare, Inc.",1,4,daptomycin; glycopyrrolate; phenylephrine; succinylcholine
+91658,2023-02-10,B. Braun Medical Inc.,1,1,sodium chloride
+91710,2023-02-15,"Azurity Pharmaceuticals, Inc.",1,1,testosterone cypionate
+91977,2023-03-29,"Accord Healthcare, Inc.",0,1,dodex
+91983,2023-03-29,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,norepinephrine
+92113,2023-04-07,Methapharm Inc,1,1,pantoprazole
+92074,2023-04-11,Sanofi-Aventis U.S. LLC,1,1,admelog
+92140,2023-04-19,Sun Pharmaceutical Industries Ltd.,0,1,fyremadel
+92292,2023-05-09,B. Braun Medical Inc,0,1,heparin
+92320,2023-05-11,Hikma Pharmaceuticals USA Inc.,0,1,lorazepam
+92341,2023-05-15,Astral SteriTech Private Ltd.,1,5,ampicillin; ampicillin sulbactam; cefepime; ceftriaxone; piperacillin tazobactam
+92376,2023-05-19,Sagent Pharmaceuticals Inc,1,1,nafcillin
+92403,2023-05-23,"Fresenius Medical Care Holdings, Inc.",1,1,sodium chloride
+92425,2023-05-30,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,amphotericin b liposome
+92639,2023-07-03,"Accord Healthcare, Inc.",0,2,atropine; bivalirudin
+92678,2023-07-11,Sagent Pharmaceuticals,1,1,oxacillin
+92900,2023-08-14,Caplin Steriles Limited,0,1,milrinone
+93073,2023-08-22,Sofie Co dba Sofie,1,1,florbetaben f
+93201,2023-08-24,Baxter Healthcare Corporation,1,1,doxil (doxorubicin liposome
+92968,2023-09-05,BE PHARMACEUTICALS AG,1,1,pantoprazole
+93006,2023-09-07,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,cequa
+93044,2023-09-12,"Tolmar, Inc.",0,1,eligard
+93128,2023-09-28,Eugia US LLC,0,1,triamcinolone acetonide
+93124,2023-10-02,Pfizer Inc.,0,2,lidocaine; sodium bicarbonate
+93265,2023-10-18,Exela Pharma Sciences LLC,0,3,elcys (cysteine; midazolam; sodium bicarbonate
+93681,2023-12-21,Pfizer Inc.,0,2,atropine; sodium bicarbonate
+93693,2023-12-21,PFIZER,0,1,bleomycin
+93747,2024-01-10,BE PHARMACEUTICALS AG,1,1,fosaprepitant
+93805,2024-01-11,Par Sterile Products LLC,0,1,vasostrict (vasopressin
+93945,2024-02-06,Mallinckrodt Hospital Products Inc.,1,2,acthar gel (repository corticotropin; terlivaz (terlipressin
+94025,2024-02-15,Eugia US LLC,0,1,methocarbamol
+94073,2024-02-20,Eugia US LLC,0,1,nicardipine
+94075,2024-02-20,Eugia US LLC,0,1,methylprednisolone
+94081,2024-02-22,Eugia US LLC,0,1,tobramycin
+94166,2024-03-04,Par Sterile Products LLC,0,1,treprostinil
+94184,2024-03-06,B. Braun Medical Inc,1,1,potassium chloride
+94214,2024-03-12,Eli Lilly & Company,1,1,sterile diluent
+94272,2024-03-22,B. Braun Medical Inc,1,1,lactated ringer's
+94442,2024-04-19,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,amphotericin b liposome
+94481,2024-04-23,Regeneron Pharmaceuticals Inc,1,1,eylea
+94452,2024-04-24,SOMERSET THERAPEUTICS LLC,0,1,haloperidol
+94486,2024-04-25,Sagent Pharmaceuticals,0,1,methylprednisolone
+94568,2024-05-07,PACIRA PHARMACEUTICALS INC,0,1,drug label: zilrettaâ¿ (triamcinolone ac
+94619,2024-05-13,"American Regent, Inc.",0,1,vasopressin
+94621,2024-05-14,"American Regent, Inc.",1,1,nicardipine
+94646,2024-05-15,Regeneron Pharmaceuticals Inc,1,1,eylea
+94653,2024-05-20,"Genentech, Inc.",1,1,cathflo activase
+94681,2024-05-20,Pfizer Inc.,1,2,buprenorphine; labetalol
+94680,2024-05-22,Eugia US LLC,0,1,eptifibatide
+94685,2024-05-23,Eugia US LLC,0,1,dexamethasone
+94686,2024-05-23,"Dr. Reddy's Laboratories, Inc.",1,1,zoledronic acid
+94707,2024-05-28,Sagent Pharmaceuticals,0,1,docetaxel
+94791,2024-06-12,PACIRA PHARMACEUTICALS INC,0,1,zilretta (triamcinolone acetonide extend
+94842,2024-06-18,"Accord Healthcare, Inc.",0,1,dodex
+94914,2024-06-27,Zydus Pharmaceuticals (USA) Inc,0,1,cyanocobalamin
+94912,2024-07-02,Zydus Pharmaceuticals (USA) Inc,0,1,verapamil
+94922,2024-07-02,Zydus Pharmaceuticals (USA) Inc,0,1,micafungin
+94913,2024-07-02,SUN PHARMACEUTICAL INDUSTRIES INC,1,1,decitabine
+95035,2024-07-24,B. Braun Medical Inc,0,1,sodium chloride
+95059,2024-07-26,Eugia US LLC,0,1,progesterone
+95102,2024-08-01,Baxter Healthcare Corporation,0,1,heparin (heparin
+95399,2024-09-19,"Gilead Sciences, Inc.",0,1,veklury
+95420,2024-09-23,"Advanced Accelerator Applications USA, Inc.",1,1,pluvicto
+95455,2024-10-01,"ACCORD HEALTHCARE, INC.",0,1,cisplatin
+95711,2024-11-11,"American Regent, Inc.",0,1,venofer
+95836,2024-11-22,"Jubilant Draximage Inc., dba Jubilant Radiopharma",0,1,kit the preparation of technetium tc sul
+95839,2024-11-26,"Curium US, LLC",1,1,kit the preparation of technetium tc ses
+96018,2024-12-18,Eugia US LLC,1,1,medroxyprogesterone
+96073,2024-12-27,Eugia US LLC,0,1,progesterone
+96115,2025-01-10,"Teva Pharmaceuticals USA, Inc",0,1,granix
+96291,2025-02-13,Zydus Pharmaceuticals (USA) Inc,0,1,nelarabine
+96325,2025-02-27,"Amgen, Inc.",0,1,neupogen
+96481,2025-03-07,Exela Pharma Sciences LLC,1,1,sodium bicarbonate
+96569,2025-03-21,Somerset Therapeutics Private Limited,1,2,haloperidol; methocarbamol
+96636,2025-04-02,Amerisource Health Services LLC,1,1,haloperidol
+96680,2025-04-10,Eugia US LLC,1,1,testosterone cypionate
+96648,2025-04-17,"Amneal Pharmaceuticals, LLC",0,1,ropivacaine
+96695,2025-04-18,"American Regent, Inc.",1,1,nicardipine
+96718,2025-04-21,Eugia US LLC,0,1,tirofiban
+96877,2025-05-27,"Fresenius Medical Care Holdings, Inc.",1,1,sodium chloride
+96976,2025-05-29,Eugia US LLC,0,1,gentamicin
+97329,2025-06-10,"IMMUNOCORE, LLC",0,1,kimmtrak
+97170,2025-06-30,"Cipla USA, Inc.",1,1,budesonide inhalation
+97220,2025-07-10,Pfizer Inc.,1,2,bicillin l-a (penicillin g benzathine; bicillin l-a (penicllin g benzathine
+97294,2025-07-22,Hikma Pharmaceuticals USA Inc.,0,1,lorazepam
+97348,2025-07-30,Exela Pharma Sciences LLC,0,1,sodium bicarbonate
+97368,2025-08-04,B BRAUN MEDICAL INC,1,2,lactated ringer's; sodium chloride
+97364,2025-08-04,PFIZER INC,1,2,label: bicarbonate; label: epinephrine
+97477,2025-08-26,B BRAUN MEDICAL INC,1,1,sterile water
+97510,2025-08-27,Zydus Pharmaceuticals (USA) Inc,0,1,succinylcholine
+97549,2025-09-05,Sandoz Inc,1,1,cyclophosphamide
+97690,2025-09-26,"Dr. Reddy's Laboratories, Inc.",0,1,succinylcholine
+97711,2025-10-01,Aspiro Pharma Limited,0,1,ketorolac
+97760,2025-10-08,ASTRAZENECA PHARMACEUTICALS,1,1,fasenra
+97710,2025-10-10,"Samsung Bioepis Co., Ltd.",1,1,hadlima
+97839,2025-10-21,Bristol-Myers Squibb Company,1,1,opdualag
+97841,2025-10-27,Otsuka ICU Medical LLC,1,1,sodium chloride
+97909,2025-10-31,Cipla Limited,0,1,phytonadione
+97945,2025-11-06,"Fresenius Kabi USA, LLC",0,1,famotidine
+97990,2025-11-13,Lupin Pharmaceuticals Inc.,0,1,ganirelix
+98063,2025-11-26,SOMERSET THERAPEUTICS LLC,0,1,cisatracurium
+98100,2025-12-19,Novo Nordisk Inc.,0,1,wegovy
+98247,2026-01-02,"Cipla USA, Inc.",0,1,lanreotide
+98388,2026-02-04,SOMERSET THERAPEUTICS LLC,0,1,dexamethasone
+98401,2026-02-10,LEO PHARMA INC,1,1,adbry
+98581,2026-03-11,"Fresenius Kabi USA, LLC",1,2,dextrose; sodium chloride
+98575,2026-03-13,"Cipla USA, Inc.",1,1,lanreotide
+98610,2026-03-13,"ENDO USA, Inc.",0,1,buprenorphine
+98609,2026-03-17,"Teva Pharmaceuticals USA, Inc",1,1,octreotide
+98593,2026-03-17,"Chiesi USA, Inc.",1,1,curosurf
+98656,2026-03-24,GE Healthcare Ireland Limited,0,1,ge healthcare omnipaque
+98690,2026-04-01,International Medication Systems Ltd.,1,1,epinephrine
+98724,2026-04-02,"Huons Co., Ltd.",1,3,bupivacaine; lidocaine; sodium chloride
+98809,2026-04-24,Lupin Pharmaceuticals Inc.,0,1,liraglutide
+98810,2026-04-24,"Teva Pharmaceuticals USA, Inc",1,1,octreotide
+98883,2026-05-04,Sagent Pharmaceuticals,0,1,busulfan
+98915,2026-05-08,UCB Biosciences Inc.,1,1,cimzia
+98976,2026-05-12,"Spectra Medical Devices, Llc",1,1,lidocaine
+98921,2026-05-12,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,doxorubin liposome
+98997,2026-05-14,"Fresenius Kabi USA, LLC",0,1,epinephrine
+99113,2026-05-29,SUN PHARMACEUTICAL INDUSTRIES INC,0,1,budesonide inhalation
+99220,2026-06-07,ONESOURCE SPECIALTY PHARMA LIMITED,0,1,methohexital
+99216,2026-06-10,ACCORD BIOPHARMA INC,1,1,imuldosa
+99237,2026-06-12,"Par Health USA, LLC",0,1,buprenorphine hcl
+99296,2026-06-23,Lupin Pharmaceuticals Inc.,1,1,glucagon emergency kit low blood sugar
+99312,2026-06-24,Reliance Life Sciences Private Limited,1,3,azacitidine; bortezomib; pemetrexed
+99364,2026-07-02,MYLAN PHARMACEUTICALS INC,0,1,mycophenolate mofetil
+99376,2026-07-06,"Chiesi USA, Inc.",1,1,cleviprex (clevidipine
+99388,2026-07-14,Precision Dose Inc.,0,1,glycopyrrolate oral
+99449,2026-07-16,"Fresenius Kabi USA, LLC",0,3,glycopyrrolate; lidocaine; naropin (ropivacaine
+99437,2026-07-17,Sunny Pharmtech Inc.,0,1,cyclophosphamide
+99503,2026-07-24,"American Regent, Inc.",0,10,acetylcysteine; aminaocaproic acid; atropine; cyanocobalamin; multrys (trace elements; nicardipine; nitroglycerin; papaverine hcl; selenious acid; tralement (trace elements
+99463,2026-07-24,Baxter Healthcare Corporation,0,1,cefazolin dextrose
+99523,2026-07-28,Regeneron Pharmaceuticals Inc,1,1,libtayo
+99510,2026-07-31,Liebel-Flarsheim Company LLC,0,1,optiray imaging bulk package
+99500,2026-08-06,Baxter Healthcare Corporation,1,9,cardene iv; clindamycin; daptomycin; dexmedetomidine; famotidine; myxredlin; pantoprazole; vancomycin; vasopressin
+99570,2026-08-06,Mallinckrodt Hospital Products Inc.,0,1,acthar gel (repository corticotropin
+99603,2026-08-10,"Fresenius Kabi USA, LLC",0,1,tyenne
+99670,2026-08-11,"American Regent, Inc.",1,1,epinephrine
+99678,2026-08-17,Baxter Healthcare Corporation,0,1,sodium chloride
+99679,2026-08-17,Baxter Healthcare Corporation,0,1,dextrose
+99703,2026-08-19,B BRAUN MEDICAL INC,0,1,sodium chloride
+99705,2026-08-19,"Chiesi USA, Inc.",0,1,revcovi
+99750,2026-08-26,Mylan Pharmaceuticals Inc,0,1,carton label: mycophenolate mofetil
+99763,2026-08-28,"Amneal Pharmaceuticals of New York, LLC",0,1,phytonadione
+99824,2026-09-04,Pfizer,1,1,dopamine hcl inj.
+99902,2026-09-08,"Par Health USA, LLC",0,1,buprenorphine
+99890,2026-09-18,"Par Health USA, LLC",0,1,dexmedetomidine hcl
+99972,2026-09-23,J&J INNOVATIVE MEDICINE,0,1,imaavy
+100017,2026-10-01,Zydus Pharmaceuticals (USA) Inc,0,1,hydrocortisone
+100051,2026-10-08,"Par Health USA, LLC",0,1,brevital
+100072,2026-10-13,"Par Health USA, LLC",0,1,argatroban
+100143,2026-10-14,"American Regent, Inc.",0,1,cyanocobalamin
+100204,2026-10-22,American Health Packaging,0,1,cyanocobalamin
+100208,2026-10-22,Sagent Pharmaceuticals,0,1,famotidine
+100263,2026-11-02,Eugia US LLC,0,1,vancomycin
+100278,2026-11-03,"American Regent, Inc.",0,1,cyanocobalamin
+100322,2026-11-10,B BRAUN MEDICAL INC,1,1,sterile water
+100372,2026-11-13,GLENMARK PHARMACEUTICALS INC,0,1,phytonadione

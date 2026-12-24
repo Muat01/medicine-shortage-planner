@@ -1,0 +1,826 @@
+drug,seller,maker,product_ndc,limited_or_unavailable,first_posted
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4776,0,02/22/2012
+dexmedetomidine,"Mylan Institutional, a Viatris Company",Mylan Institutional Galway,67457-251,0,04/10/2020
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7930,1,03/01/2022
+sterile water,"Hospira, Inc., a Pfizer Company",,0409-4887,0,11/23/2021
+methylprednisolone,Pfizer Inc.,,0009-3073,1,12/15/2021
+dexamethasone,"Fresenius Kabi USA, LLC",,76045-0212,1,02/08/2019
+methylprednisolone,Pfizer Inc.,,0009-0306,1,12/15/2021
+morphine,"Hospira, Inc., a Pfizer Company",,0409-1890,1,10/31/2017
+dexmedetomidine,"Jiangsu Hengrui Pharmaceuticals Co., Ltd.",Hengrui,0781-3493,0,04/10/2020
+midazolam,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6056,0,04/02/2020
+atropine,Accord Healthcare Inc.,,16729-526,1,01/01/2012
+technetium tc- pyrophosphate kit,"Sun Pharmaceutical Industries, Inc.",,45567-0060,1,12/27/2023
+carboplatin,Teyro Labs,teyro labs private,69339-366,0,04/28/2023
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-285,1,03/23/2018
+sodium acetate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-032,1,03/23/2016
+fentanyl,"Hospira, Inc., a Pfizer Company",,0409-9094,0,01/01/2012
+rifampin,Sanofi-Aventis U.S. LLC,,0068-0597,1,02/17/2021
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-9137,0,02/22/2012
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-2510,0,02/20/2018
+sodium acetate,"Hospira, Inc., a Pfizer Company",,0409-3299,0,02/03/2016
+furosemide,Baxter Healthcare,Baxter,36000-284,0,04/07/2020
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1165,0,02/20/2018
+rocuronium,Piramal Critical Care Inc.,sanovel i̇laç san. ve tic. a.ş. i̇stanbul,66794-229,0,02/15/2023
+lidocaine,"Fresenius Kabi USA, LLC",,63323-493,1,02/22/2012
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-0525,0,02/20/2018
+ropivacaine,Eugia US LLC,Eugia (Aurobindo),55150-195,1,03/23/2018
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-1746,0,02/20/2018
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1163,0,02/20/2018
+methylprednisolone,Pfizer Inc.,,0009-3475,1,12/15/2021
+bupivacaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-464,1,02/20/2018
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-5010,0,02/20/2018
+valproate,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9785,0,12/30/2020
+methotrexate,"Hospira, Inc., a Pfizer Company",,61703-408,0,03/13/2023
+heparin,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-519,1,11/14/2017
+carboplatin,Accord Healthcare Inc.,,16729-295,1,04/28/2023
+sodium acetate,"Hospira, Inc., a Pfizer Company",,0409-3299,0,02/03/2016
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1159,0,02/20/2018
+carboplatin,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),61703-339,1,04/28/2023
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-9046,1,02/20/2018
+bupivacaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-472,0,02/20/2018
+methylprednisolone,Amneal Pharmaceuticals,Amneal,70121-1574,0,12/15/2021
+amino acid,Otsuka ICU Medical LLC,,0990-7172,0,12/08/2020
+bupivacaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-466,0,02/20/2018
+dexmedetomidine,"Azurity Pharmaceuticals, Inc",Gland Pharma,72572-127,0,04/10/2020
+bupivacaine,"Somerset Therapeutics, LLC",,70069-753,1,02/20/2018
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2308,0,04/02/2020
+lidocaine,"Fresenius Kabi USA, LLC",,63323-492,1,02/22/2012
+clindamycin,Baxter Healthcare,Baxter,0338-3612,1,03/21/2023
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-1761,0,02/20/2018
+carboplatin,Eugia US LLC,Eugia (Aurobindo),55150-386,0,04/28/2023
+morphine,"Fresenius Kabi USA, LLC",,76045-004,1,10/31/2017
+liraglutide,"Novo Nordisk, Inc.",,0480-3667,0,07/18/2023
+"bupivacaine , epinephrine","Fresenius Kabi USA, LLC",,63323-462,1,02/20/2018
+bupivacaine,Aspiro Pharma Limited,Aspiro/Hetero,31722-275,0,02/20/2018
+dexmedetomidine,Baxter Healthcare,Baxter,43066-555,0,04/10/2020
+ropivacaine,"Somerset Therapeutics, LLC",,70069-067,0,03/23/2018
+dexmedetomidine,Pfizer Inc.,,0409-2815,0,04/10/2020
+carboplatin,Accord Healthcare Inc.,,16729-295,1,04/28/2023
+carboplatin,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),61703-360,1,04/28/2023
+azacitidine,"Teva Pharmaceuticals USA, Inc.",,68001-313,1,12/22/2020
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7923,0,02/14/2022
+carboplatin,"Teva Pharmaceuticals USA, Inc.",Teva,0703-4246,0,04/28/2023
+clindamycin,Sagent Pharmaceuticals,,25021-115,1,03/21/2023
+rocuronium,Sandoz Inc.,Sandoz,0781-3220,0,02/15/2023
+lorazepam,"Hikma Pharmaceuticals USA, Inc.",,0641-6002,1,09/05/2018
+dobutamine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2344,0,11/06/2017
+amino acid,Baxter Healthcare,Baxter,0338-1130,0,12/08/2020
+dexamethasone,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-422,0,02/08/2019
+ropivacaine,InfoRLife SA,,25021-671,1,03/27/2018
+meperidine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6054,0,05/30/2025
+dobutamine,"Hainan Poly Pharm. Co., Ltd.",Poly Pharm,70436-203,0,11/06/2017
+morphine,"Hospira, Inc., a Pfizer Company",,0409-1893,1,10/31/2017
+furosemide,"Hospira, Inc., a Pfizer Company",,0409-6102,0,04/07/2020
+dextrose monohydrate,"Hospira, Inc., a Pfizer Company",,0409-7517,1,01/13/2022
+bupivacaine,Kindos Pharmaceuticals Co. Ltd.,,71288-725,1,02/20/2018
+dextrose monohydrate,Baxter Healthcare,,0338-0023,0,03/01/2022
+atropine,"Somerset Therapeutics, LLC",,70069-631,0,01/01/2012
+etomidate,"Hospira, Inc., a Pfizer Company",,0409-6695,0,10/05/2022
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-7535,0,02/20/2018
+dextrose monohydrate,"Fresenius Kabi USA, LLC",,65219-462,1,02/14/2022
+sodium bicarbonate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-083,1,07/24/2017
+methylprednisolone,Pfizer Inc.,,0009-3073,1,12/15/2021
+dexmedetomidine,Accord Healthcare Inc.,Intas/Accord,16729-239,1,04/10/2020
+dextrose monohydrate,Baxter Healthcare,,0338-0719,1,10/11/2024
+sterile water,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-185,0,11/23/2021
+morphine,"Hikma Pharmaceuticals USA, Inc.",,0641-6019,0,11/03/2017
+fentanyl,"Hikma Pharmaceuticals USA, Inc.",,0641-6025,1,12/20/2023
+furosemide,"Hospira, Inc., a Pfizer Company",,0409-6102,1,04/07/2020
+amino acid,B. Braun Medical Inc.,,0264-1933,0,12/08/2020
+rocuronium,"Fresenius Kabi USA, LLC",Fresenius Kabi,65219-065,1,02/15/2023
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-252,1,06/13/2018
+"bupivacaine , epinephrine","Fresenius Kabi USA, LLC",,63323-460,0,02/20/2018
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1160,0,02/20/2018
+atropine,Accord Healthcare Inc.,Intas/Accord,16729-483,1,01/01/2020
+ifosfamide,Baxter Healthcare,,10019-926,0,06/12/2026
+bupivacaine,Aspiro Pharma Limited,Aspiro/Hetero,31722-276,0,02/20/2018
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-482,1,10/14/2016
+amino acid,Baxter Healthcare,Baxter,0338-0502,0,12/08/2020
+etomidate,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9507,0,10/05/2022
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-3812,1,02/20/2018
+promethazine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6084,1,11/21/2023
+fentanyl,"Hikma Pharmaceuticals USA, Inc.",,0641-6247,0,12/20/2023
+hydromorphone,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2634,1,10/31/2017
+dexamethasone,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-0367,0,02/08/2019
+hydromorphone,"Fresenius Kabi USA, LLC",,76045-009,1,10/31/2017
+heparin,Baxter Healthcare,,0338-0433,0,11/14/2017
+rocuronium,"XGen Pharmaceuticals DJB, Inc.",,39822-4200,0,02/15/2023
+lidocaine,"Fresenius Kabi USA, LLC",,63323-484,1,02/22/2012
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-286,1,03/23/2018
+clindamycin,Sandoz Inc.,inforlife sa,72572-076,0,03/21/2023
+sodium bicarbonate,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-6625,0,03/01/2017
+dextrose monohydrate,Baxter Healthcare,,0338-0017,0,02/14/2022
+bupivacaine,Aspiro Pharma Limited,Aspiro/Hetero,31722-275,0,02/20/2018
+metronidazole,Baxter Healthcare,,0338-1055,0,01/13/2022
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4282,1,02/22/2012
+dexmedetomidine,Gland Pharma Limited,,66794-230,0,04/10/2020
+vinblastine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-278,1,12/11/2026
+hydromorphone,"Fresenius Kabi USA, LLC",,63323-851,1,10/31/2017
+ketorolac,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6042,1,06/06/2018
+dexmedetomidine,"Par Health, USA LLC",Par Sterile,42023-146,1,04/10/2020
+bupivacaine,Eugia US LLC,Eugia (Aurobindo),55150-249,0,02/20/2018
+methotrexate,"Teva Pharmaceuticals USA, Inc.",Teva,0703-3675,1,03/13/2023
+ketorolac,Gland Pharma Limited,,25021-701,0,03/23/2018
+ketorolac,Baxter Healthcare,Baxter,0338-0069,1,06/06/2018
+dextrose monohydrate,"Fresenius Kabi USA, LLC",,65219-464,0,02/14/2022
+amino acid,Baxter Healthcare,Baxter,0338-0502,0,12/08/2020
+methylprednisolone,Sagent Pharmaceuticals,,25021-820,1,12/15/2021
+dexmedetomidine,Pfizer Inc.,,0409-7853,0,04/10/2020
+etomidate,"Caplin Steriles, Ltd.",Caplin,72485-508,0,10/05/2022
+clindamycin,Sandoz Inc.,Sandoz,0781-3288,0,03/21/2023
+clindamycin,Pfizer Inc.,,0009-0902,1,03/21/2023
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-162,0,02/20/2018
+dopamine,Baxter Healthcare,,0338-1005,0,11/06/2017
+midazolam,"Avet Pharmaceuticals, Inc.",Gland Pharma,23155-601,0,04/02/2020
+clindamycin,Sandoz Inc.,inforlife sa,72572-074,0,03/21/2023
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4713,0,02/22/2012
+carboplatin,"Avyxa Pharma, LLC",,83831-141,0,04/28/2023
+morphine,"Hospira, Inc., a Pfizer Company",,0409-1891,0,10/31/2017
+dexmedetomidine,Pfizer Inc.,,0409-7838,0,04/10/2020
+sodium acetate,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6262,0,02/03/2016
+fentanyl,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-806,0,01/01/2012
+lorazepam,"Hikma Pharmaceuticals USA, Inc.",,0641-6003,1,09/05/2018
+dexamethasone,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6146,0,02/08/2019
+lorazepam,"Hikma Pharmaceuticals USA, Inc.",,0641-6001,1,09/05/2018
+furosemide,Eugia US LLC,Eugia (Aurobindo),55150-323,0,04/07/2020
+dexamethasone,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-165,1,02/08/2019
+ropivacaine,"Somerset Therapeutics, LLC",,70069-062,0,03/23/2018
+meperidine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6053,0,05/30/2025
+dexmedetomidine,"Jiangsu Hengrui Pharmaceuticals Co., Ltd.",Hengrui,0781-3494,0,04/10/2020
+dexmedetomidine,HQ Specialty Pharma,,44567-601,0,04/10/2020
+dextrose monohydrate,Baxter Healthcare,,0338-0017,0,02/14/2022
+methylprednisolone,Pfizer Inc.,,0009-0280,1,12/15/2021
+carboplatin,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),61703-600,1,04/28/2023
+bupivacaine,Eugia US LLC,Eugia (Aurobindo),55150-172,0,02/20/2018
+dextrose monohydrate,Baxter Healthcare,,0338-0017,0,02/14/2022
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-287,0,03/23/2018
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-9045,1,02/20/2018
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-288,0,03/23/2018
+sodium bicarbonate,"Exela Pharma Sciences, LLC",exela pharma sciences,51754-5012,0,07/24/2017
+furosemide,"Fresenius Kabi USA, LLC",,63323-280,0,04/07/2020
+carboplatin,Teyro Labs,teyro labs private,69339-367,0,04/28/2023
+sodium bicarbonate,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-5555,1,03/01/2017
+dextrose monohydrate,Baxter Healthcare,,0338-0017,1,02/14/2022
+sufentanil,"Hikma Pharmaceuticals USA, Inc.",,17478-050,1,05/03/2022
+methotrexate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-123,1,03/13/2023
+hydromorphone,"Fresenius Kabi USA, LLC",,63323-851,0,10/31/2017
+carboplatin,Accord Healthcare Inc.,,16729-295,1,04/28/2023
+"bupivacaine , epinephrine","Fresenius Kabi USA, LLC",Fresenius Kabi,63323-461,1,02/20/2018
+liraglutide,"Hikma Pharmaceuticals USA, Inc.",hybio pharmaceutical,0143-9144,0,07/18/2023
+clindamycin,Baxter Healthcare,Baxter,0338-3814,1,03/21/2023
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-0001,1,04/02/2020
+ketorolac,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3793,1,03/26/2018
+bupivacaine,"Somerset Therapeutics, LLC",,70069-753,1,02/20/2018
+bupivacaine,Eugia US LLC,Eugia (Aurobindo),55150-170,0,02/20/2018
+morphine,Piramal Critical Care Inc.,,66794-162,1,10/31/2017
+lidocaine,Anthea Pharma,,83634-653,0,02/22/2012
+amino acid,Otsuka ICU Medical LLC,,0990-4178,1,12/08/2020
+dextrose monohydrate,B. Braun Medical Inc.,,0264-7510,1,02/14/2022
+bupivacaine,"Somerset Therapeutics, LLC",,70069-752,1,02/20/2018
+lidocaine,"Fresenius Kabi USA, LLC",,63323-486,1,02/22/2012
+dobutamine,Baxter Healthcare,,0338-1073,0,11/06/2017
+dexmedetomidine,HQ Specialty Pharma,,44567-600,0,04/10/2020
+dexmedetomidine,"Azurity Pharmaceuticals, Inc",Gland Pharma,72572-128,0,04/10/2020
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7923,0,02/14/2022
+azacitidine,"Hikma Pharmaceuticals USA, Inc.",Thymoorgan,0143-9606,1,12/18/2020
+dextrose monohydrate,Baxter Healthcare,,0338-0070,0,02/14/2022
+dexamethasone,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-165,1,02/08/2019
+dextrose monohydrate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-824,0,03/01/2022
+sterile water,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-178,1,11/23/2021
+fentanyl,"Hikma Pharmaceuticals USA, Inc.",,0641-6026,1,12/20/2023
+dexmedetomidine,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-925,0,04/10/2020
+rocuronium,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1403,0,02/15/2023
+methotrexate,Accord Healthcare Inc.,Intas/Accord,16729-277,1,03/13/2023
+dexmedetomidine,"Meitheal Pharmaceuticals, Inc.",,71288-505,0,04/10/2021
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7120,0,10/11/2024
+dexmedetomidine,"Fresenius Kabi USA, LLC",,63323-671,1,04/10/2020
+ropivacaine,"Caplin Steriles, Ltd.",Caplin,43066-015,1,12/22/2020
+methylprednisolone,Pfizer Inc.,,0009-0280,0,12/15/2021
+dextrose monohydrate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-824,1,03/01/2022
+dexmedetomidine,Gland Pharma Limited,Dr. Reddy's,43598-976,0,04/10/2020
+midazolam,Gland Pharma Limited,,25021-655,1,04/02/2020
+fentanyl,"Hikma Pharmaceuticals USA, Inc.",,0641-6028,0,12/20/2023
+dopamine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9252,1,11/06/2017
+propranolol,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-604,0,10/31/2023
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7922,0,02/14/2022
+furosemide,"Hospira, Inc., a Pfizer Company",,0409-6102,1,04/07/2020
+dopamine,"Hospira, Inc., a Pfizer Company",,0409-0042,0,11/06/2017
+dobutamine,"Hospira, Inc., a Pfizer Company",,0409-1100,0,11/06/2017
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-4208,0,02/20/2018
+ifosfamide,Baxter Healthcare,,0338-3991,0,06/12/2026
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3182,1,02/22/2012
+fentanyl,"Hikma Pharmaceuticals USA, Inc.",,0641-6029,0,12/20/2023
+amino acid,Baxter Healthcare,,0338-0644,0,12/08/2020
+etomidate,"Hospira, Inc., a Pfizer Company",,0409-6695,0,10/05/2022
+furosemide,"Hospira, Inc., a Pfizer Company",,0409-6102,1,04/07/2020
+sterile water,Nephron Pharmaceuticals Corporation,,0487-6105,1,11/23/2021
+hydromorphone,"Hikma Pharmaceuticals USA, Inc.",,0641-6254,0,11/01/2017
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3181,1,02/22/2012
+etomidate,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),72572-161,0,10/05/2022
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-254,0,06/13/2018
+furosemide,Gland Pharma Limited,,25021-311,1,04/07/2020
+furosemide,"Hospira, Inc., a Pfizer Company",,0409-6102,1,04/07/2020
+ropivacaine,"Caplin Steriles, Ltd.",Caplin,43066-019,0,12/22/2020
+lidocaine,"Fresenius Kabi USA, LLC",,63323-491,1,02/22/2012
+hydromorphone,"Fresenius Kabi USA, LLC",,63323-854,0,11/01/2017
+ketorolac,Sagent Pharmaceuticals,,25021-700,1,03/26/2018
+dextrose monohydrate,Baxter Healthcare,,0338-0017,0,02/14/2022
+amino acid,Baxter Healthcare,,0338-0644,0,12/08/2020
+fentanyl,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-806,0,01/01/2012
+hydromorphone,"Fresenius Kabi USA, LLC",,63323-852,1,10/31/2017
+ketorolac,Sagent Pharmaceuticals,,25021-701,0,03/26/2018
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-488,1,10/14/2016
+hydromorphone,"Teva Pharmaceuticals USA, Inc.",Hospira (Pfizer),0703-0018,1,11/01/2017
+dexamethasone,"Somerset Therapeutics, LLC",,70069-025,0,02/08/2019
+lidocaine,Anthea Pharma,,83634-653,0,02/22/2012
+ketorolac,Alembic Pharmaceuticals,Alembic,62332-599,0,03/23/2018
+dexmedetomidine,Amneal Pharmaceuticals,Amneal,70121-1389,0,04/10/2020
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-6581,0,02/20/2018
+lidocaine,"Fresenius Kabi USA, LLC",,63323-486,1,02/22/2012
+ifosfamide,"Hikma Pharmaceuticals USA, Inc.",Thymoorgan,0143-9531,1,06/12/2026
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2305,1,04/02/2020
+etomidate,Gland Pharma Limited,,72266-146,0,10/05/2022
+lidocaine,Anthea Pharma,,83634-651,0,02/22/2012
+dopamine,Baxter Healthcare,,0338-1005,0,11/06/2017
+carboplatin,Gland Pharma Limited,,54288-164,1,04/28/2023
+methotrexate,"Hospira, Inc., a Pfizer Company",,61703-124,0,03/13/2023
+furosemide,Eugia US LLC,Eugia (Aurobindo),55150-322,1,04/07/2020
+lidocaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-202,0,02/22/2012
+methylprednisolone,Amneal Pharmaceuticals,Amneal,70121-1574,0,12/15/2021
+hydromorphone,"Hospira, Inc., a Pfizer Company",,0409-1312,1,10/31/2017
+ifosfamide,"Hikma Pharmaceuticals USA, Inc.",Thymoorgan,0143-9530,1,06/12/2026
+dexmedetomidine,Pfizer Inc.,,0409-3301,0,04/10/2020
+azacitidine,Bristol Myers Squibb Co.,,59572-102,0,12/18/2020
+fentanyl,"Hospira, Inc., a Pfizer Company",,0409-9094,1,01/01/2012
+morphine,"Fresenius Kabi USA, LLC",,76045-005,1,10/31/2017
+lorazepam,"Hikma Pharmaceuticals USA, Inc.",,0641-6044,1,09/05/2018
+olipudase alfa-rpcp,Sanofi-Aventis U.S. LLC,,58468-0050,0,11/16/2026
+lorazepam,"Amphastar Pharmaceuticals, Inc.",IMS (Amphastar),76329-8261,0,05/03/2018
+meperidine,"Hospira, Inc., a Pfizer Company",,0409-1176,0,05/30/2025
+furosemide,Baxter Healthcare,Baxter,36000-282,0,04/07/2020
+morphine,"Hikma Pharmaceuticals USA, Inc.",,0641-6020,0,11/03/2017
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-483,0,10/14/2016
+atropine,"Somerset Therapeutics, LLC",,70069-641,0,01/01/2012
+heparin,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-519,1,11/14/2017
+dextrose monohydrate,Baxter Healthcare,,0338-0017,0,02/14/2022
+atropine,"Amphastar Pharmaceuticals, Inc.",IMS (Amphastar),76329-3340,0,01/01/2020
+furosemide,Accord Healthcare Inc.,Intas/Accord,16729-500,1,04/07/2020
+methylprednisolone,Sagent Pharmaceuticals,,25021-821,1,12/15/2021
+dopamine,"Hospira, Inc., a Pfizer Company",,0409-7809,1,11/06/2017
+rocuronium,Sandoz Inc.,Sandoz,0781-3220,0,02/15/2023
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2596,0,04/02/2020
+methylprednisolone,Pfizer Inc.,,0009-3073,0,12/15/2021
+lidocaine,Baxter Healthcare,,0338-0409,1,10/25/2017
+ropivacaine,InfoRLife SA,,25021-652,0,03/27/2018
+morphine,"Fresenius Kabi USA, LLC",,63323-452,0,10/31/2017
+promethazine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6085,1,11/21/2023
+bupivacaine,Aspiro Pharma Limited,Aspiro/Hetero,31722-277,0,02/20/2018
+rocuronium,Baxter Healthcare,Baxter,43066-013,0,02/15/2023
+ifosfamide,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-142,1,06/12/2026
+morphine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3814,0,10/31/2017
+liraglutide,"Novo Nordisk, Inc.",,0169-4060,1,07/18/2023
+sodium bicarbonate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-089,0,07/24/2017
+lidocaine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9595,0,06/13/2018
+atropine,Accord Healthcare Inc.,Intas/Accord,16729-484,0,01/01/2020
+sterile water,"Medefil, Inc.",,64253-020,0,11/23/2021
+fentanyl,"Hospira, Inc., a Pfizer Company",,0409-9094,0,01/01/2012
+rifampin,Sanofi-Aventis U.S. LLC,,0068-0660,0,02/17/2021
+sodium bicarbonate,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-6625,1,03/01/2017
+midazolam,"Avet Pharmaceuticals, Inc.",Gland Pharma,23155-601,0,04/02/2020
+lidocaine,Baxter Healthcare,,0338-0411,0,10/25/2017
+technetium tc- pyrophosphate kit,Curium US LLC,,69945-094,1,12/27/2023
+ketorolac,Baxter Healthcare,Baxter,0338-0072,0,06/06/2018
+rocuronium,Piramal Critical Care Inc.,sanovel i̇laç san. ve tic. a.ş. i̇stanbul,66794-228,0,02/15/2023
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-5738,0,02/20/2018
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-286,0,03/23/2018
+lidocaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-201,1,02/22/2012
+rocuronium,"XGen Pharmaceuticals DJB, Inc.",,39822-4200,0,02/15/2023
+heparin,B. Braun Medical Inc.,,0264-9872,1,11/14/2017
+amino acid,Baxter Healthcare,,0338-0499,1,12/08/2020
+ropivacaine,"Somerset Therapeutics, LLC",,70069-067,0,03/23/2018
+hydromorphone,"Hospira, Inc., a Pfizer Company",,0409-1283,1,10/31/2017
+ropivacaine,"Fresenius Kabi USA, LLC",,65219-632,0,03/23/2018
+sodium acetate,Milla Pharmaceuticals,s.m. farmaceutici srl tito –,71357-007,0,03/23/2016
+amino acid,Baxter Healthcare,Baxter,0338-1130,0,12/08/2020
+dexmedetomidine,"Jiangsu Hengrui Pharmaceuticals Co. (US Agent eVenus Pharmaceutical Laboratories, Inc.)",,83634-600,1,04/10/2020
+bupivacaine,Kindos Pharmaceuticals Co. Ltd.,,71288-728,1,02/20/2018
+lidocaine,"Fresenius Kabi USA, LLC",,63323-485,1,02/22/2012
+midazolam,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6060,0,04/02/2020
+triamcinolone hexacetonide,Medexus,,59137-570,0,05/04/2021
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4713,1,02/22/2012
+bupivacaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-466,1,02/20/2018
+hydromorphone,"Hospira, Inc., a Pfizer Company",,0409-1312,0,10/31/2017
+bupivacaine,Eugia US LLC,Eugia (Aurobindo),55150-250,0,02/20/2018
+liraglutide,"Novo Nordisk, Inc.",,0169-4060,1,07/18/2023
+dexamethasone,"Fresenius Kabi USA, LLC",Fresenius Kabi,76045-212,1,02/08/2019
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1162,0,02/20/2018
+ketorolac,"Fresenius Kabi USA, LLC",Fresenius Kabi,76045-107,1,03/23/2018
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-285,1,03/23/2018
+clindamycin,Sagent Pharmaceuticals,,25021-115,1,03/21/2023
+lidocaine,"Huons Co., Ltd. (South Korea)",huons,73293-0001,1,07/14/2018
+bupivacaine,Aspiro Pharma Limited,Aspiro/Hetero,31722-276,0,02/20/2018
+remifentanil,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0143-9393,1,06/28/2022
+dextrose monohydrate,"Fresenius Kabi USA, LLC",,65219-458,1,02/14/2022
+ketorolac,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-162,1,03/23/2018
+rifampin,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-351,1,02/17/2021
+dextrose monohydrate,Baxter Healthcare,,0338-0017,0,02/14/2022
+lidocaine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9577,0,06/13/2018
+carboplatin,"Avyxa Pharma, LLC",,83831-142,0,04/28/2023
+ropivacaine,InfoRLife SA,,25021-671,0,03/27/2018
+dopamine,Baxter Healthcare,,0338-1007,0,11/06/2017
+lidocaine,"Fresenius Kabi USA, LLC",,63323-496,1,02/22/2012
+dexmedetomidine,HQ Specialty Pharma,,44567-602,0,04/10/2020
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2308,1,04/02/2020
+fentanyl,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-806,0,01/01/2012
+dextrose monohydrate,Baxter Healthcare,,0338-0023,0,03/01/2022
+liraglutide,"Meitheal Pharmaceuticals, Inc.",Nanjing King-Friend,71288-563,0,07/18/2023
+clindamycin,Sandoz Inc.,Sandoz,0781-3289,0,03/21/2023
+sodium acetate,"Hospira, Inc., a Pfizer Company",,0409-3299,0,02/03/2016
+etomidate,"Caplin Steriles, Ltd.",Caplin,72485-509,0,10/05/2022
+dexamethasone,Eugia US LLC,Eugia (Aurobindo),55150-304,1,02/08/2019
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4277,0,02/22/2012
+dexamethasone,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-506,1,02/08/2019
+atropine,"Hospira, Inc., a Pfizer Company",,0409-1630,1,01/01/2012
+dexmedetomidine,Baxter Healthcare,Baxter,0338-9555,0,04/10/2020
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-9043,1,02/20/2018
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7930,1,03/01/2022
+bupivacaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-464,0,02/20/2018
+morphine,"Fresenius Kabi USA, LLC",,63323-454,0,10/31/2017
+furosemide,Eugia US LLC,Eugia (Aurobindo),55150-324,0,04/07/2020
+dextrose monohydrate,B. Braun Medical Inc.,,0264-7387,0,10/11/2024
+dobutamine,"Hospira, Inc., a Pfizer Company",,0409-0151,0,11/06/2017
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-1761,1,02/20/2018
+atropine,"Medefil, Inc.",,64253-400,0,01/01/2012
+sodium acetate,Milla Pharmaceuticals,s.m. farmaceutici srl tito –,71357-008,0,03/23/2016
+lidocaine,"Spectra Medical Devices, LLC",huons,65282-1605,1,06/14/2018
+furosemide,Accord Healthcare Inc.,Intas/Accord,16729-501,1,04/07/2020
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3183,1,02/22/2012
+"bupivacaine , epinephrine","Fresenius Kabi USA, LLC",,63323-462,0,02/20/2018
+rocuronium,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9250,0,02/15/2023
+ifosfamide,"SteriMax, Inc.",,21586-211,0,06/12/2026
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-489,1,10/14/2016
+lorazepam,"Hikma Pharmaceuticals USA, Inc.",,0641-6045,1,09/05/2018
+etomidate,"Caplin Steriles, Ltd.",Fresenius Kabi,65219-447,0,10/05/2022
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-286,0,03/23/2018
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-159,1,02/20/2018
+etomidate,Gland Pharma Limited,,72266-147,0,10/05/2022
+fentanyl,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-806,0,01/01/2012
+ketorolac,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3795,1,03/26/2018
+bupivacaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-472,0,02/20/2018
+ketorolac,"Fresenius Kabi USA, LLC",Fresenius Kabi,76045-104,1,03/23/2018
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2305,1,04/02/2020
+technetium tc- pyrophosphate kit,"Sun Pharmaceutical Industries, Inc.",,45567-0060,1,12/27/2023
+liraglutide,"Novo Nordisk, Inc.",,0480-3667,0,07/18/2023
+furosemide,"Fresenius Kabi USA, LLC",,63323-280,1,04/07/2020
+dexmedetomidine,Pfizer Inc.,,0409-1434,0,04/10/2020
+hydromorphone,"Hospira, Inc., a Pfizer Company",,0409-1304,0,10/31/2017
+hydroxocobalamin,"Teva Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0591-2888,1,11/04/2024
+dexmedetomidine,Amneal Pharmaceuticals,Amneal,70121-1389,0,04/10/2020
+ketorolac,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-162,1,03/23/2018
+rocuronium,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-228,0,02/15/2023
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-489,1,10/14/2016
+lidocaine,Anthea Pharma,,83634-653,0,02/22/2012
+dextrose monohydrate,Baxter Healthcare,,0338-0551,0,02/14/2022
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1162,0,02/20/2018
+remifentanil,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-724,1,06/28/2022
+lidocaine,"Fresenius Kabi USA, LLC",,63323-486,1,02/22/2012
+dextrose monohydrate,"Amphastar Pharmaceuticals, Inc.",IMS (Amphastar),76329-3302,1,01/13/2022
+bupivacaine,"Somerset Therapeutics, LLC",,70069-752,0,02/20/2018
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4277,0,02/22/2012
+rifampin,"Mylan Institutional, a Viatris Company",OneSource (Stelis/Steriscience),67457-445,1,02/17/2021
+liraglutide,"Hikma Pharmaceuticals USA, Inc.",hybio pharmaceutical,0143-9144,0,07/18/2023
+methotrexate,"Hospira, Inc., a Pfizer Company",,61703-408,0,03/13/2023
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4275,1,02/22/2012
+bupivacaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-466,0,02/20/2018
+dexamethasone,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-423,0,02/08/2019
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-285,0,03/23/2018
+fentanyl,"Hospira, Inc., a Pfizer Company",,0409-9094,0,01/01/2012
+carboplatin,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),61703-339,1,04/28/2023
+midazolam,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-411,0,04/02/2020
+sodium acetate,"Hospira, Inc., a Pfizer Company",,0409-7299,0,02/03/2016
+clindamycin,Sagent Pharmaceuticals,,25021-115,1,03/21/2023
+clindamycin,Pfizer Inc.,,0009-0775,1,03/21/2023
+ketorolac,Gland Pharma Limited,,25021-700,0,03/23/2018
+dobutamine,"Hospira, Inc., a Pfizer Company",,0409-0025,0,11/06/2017
+ropivacaine,Eugia US LLC,Eugia (Aurobindo),55150-199,1,03/23/2018
+midazolam,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6059,0,04/02/2020
+bupivacaine,Kindos Pharmaceuticals Co. Ltd.,,71288-722,1,02/20/2018
+dexmedetomidine,Baxter Healthcare,Baxter,0338-9557,0,04/10/2020
+"bupivacaine , epinephrine","Fresenius Kabi USA, LLC",,63323-462,1,02/20/2018
+hydromorphone,"Fresenius Kabi USA, LLC",,63323-851,0,10/31/2017
+dextrose monohydrate,Baxter Healthcare,,0338-0023,0,03/01/2022
+methylprednisolone,Pfizer Inc.,,0009-0280,1,12/15/2021
+midazolam,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-411,0,04/02/2020
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7918,0,10/11/2024
+ropivacaine,InfoRLife SA,,25021-671,1,03/27/2018
+midazolam,WG Critical Care,,44567-610,0,04/02/2020
+dexamethasone,"Fresenius Kabi USA, LLC",,76045-0210,0,02/08/2019
+etomidate,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9506,0,10/05/2022
+penicillin g benzathine,Laboratorios Atral,,84383-110,0,04/26/2023
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4282,1,02/22/2012
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3177,0,02/22/2012
+dextrose monohydrate,"Hospira, Inc., a Pfizer Company",,0409-6648,1,01/13/2022
+methylprednisolone,Pfizer Inc.,,0009-0280,1,12/15/2021
+hydromorphone,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2634,0,10/31/2017
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-1746,0,02/20/2018
+dexmedetomidine,Accord Healthcare Inc.,,16729-432,1,04/10/2020
+ropivacaine,Eugia US LLC,Eugia (Aurobindo),55150-200,0,03/23/2018
+furosemide,Accord Healthcare Inc.,Intas/Accord,16729-502,1,04/07/2020
+carboplatin,Accord Healthcare Inc.,,16729-295,1,04/28/2023
+ropivacaine,"Caplin Steriles, Ltd.",Caplin,43066-027,0,12/22/2020
+methotrexate,Accord Healthcare Inc.,Intas/Accord,16729-277,1,03/13/2023
+heparin,B. Braun Medical Inc.,,0264-9872,1,11/14/2017
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-288,1,03/23/2018
+fentanyl,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-808,0,01/01/2012
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-161,1,02/20/2018
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-9042,1,02/20/2018
+midazolam,Gland Pharma Limited,,25021-661,1,04/02/2020
+ketorolac,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6041,1,06/06/2018
+sufentanil,"Hikma Pharmaceuticals USA, Inc.",,17478-050,1,05/03/2022
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-487,0,10/14/2016
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-1749,0,02/20/2018
+midazolam,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6057,0,04/02/2020
+ketorolac,"Fresenius Kabi USA, LLC",Fresenius Kabi,76045-105,1,03/23/2018
+etomidate,Eugia US LLC,Eugia (Aurobindo),55150-222,1,10/05/2022
+carboplatin,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-172,1,04/28/2023
+conivaptan,Cumberland Pharmaceuticals Inc.,,66220-160,1,03/14/2022
+bupivacaine,"Fresenius Kabi USA, LLC",,63323-467,0,02/20/2018
+hydromorphone,"Hospira, Inc., a Pfizer Company",,0409-3365,0,10/31/2017
+lidocaine,"Hospira, Inc., a Pfizer Company",,0409-4283,1,02/22/2012
+dexmedetomidine,Pfizer Inc.,,0409-7875,0,04/10/2020
+"bupivacaine , epinephrine","Fresenius Kabi USA, LLC",Fresenius Kabi,63323-468,1,02/20/2018
+pentostatin,"Hospira, Inc., a Pfizer Company",,0409-0801,1,08/27/2026
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4278,0,02/22/2012
+dexmedetomidine,"Jiangsu Hengrui Pharmaceuticals Co., Ltd.",Hengrui,0781-3495,0,04/10/2020
+dexmedetomidine,Pfizer Inc.,,0409-1660,0,04/10/2020
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2066,0,02/22/2012
+dexmedetomidine,Pfizer Inc.,,0409-1596,0,04/10/2020
+sufentanil,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3382,1,05/03/2022
+fentanyl,"Hikma Pharmaceuticals USA, Inc.",,0641-6030,1,12/20/2023
+dexmedetomidine,Eugia US LLC,Eugia (Aurobindo),55150-297,0,04/10/2020
+hydromorphone,"Hospira, Inc., a Pfizer Company",,0409-1283,1,10/31/2017
+ropivacaine,"Caplin Steriles, Ltd.",Caplin,43066-023,1,12/22/2020
+dextrose monohydrate,B. Braun Medical Inc.,,0264-7510,1,02/14/2022
+ketorolac,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-161,0,03/23/2018
+dexmedetomidine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9532,0,04/10/2020
+dexmedetomidine,Pfizer Inc.,,0409-0155,0,04/10/2020
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7923,0,02/14/2022
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-286,1,03/23/2018
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-2253,0,02/20/2018
+rocuronium,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-426,0,02/15/2023
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7938,1,03/01/2022
+lidocaine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9575,0,06/13/2018
+dopamine,"Hospira, Inc., a Pfizer Company",,0409-1858,0,11/06/2017
+promethazine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0641-1496,0,11/21/2023
+dexmedetomidine,Eugia US LLC,Eugia (Aurobindo),55150-209,0,04/10/2020
+remifentanil,"Mylan Institutional, a Viatris Company",,72078-035,0,06/28/2022
+liraglutide,"Novo Nordisk, Inc.",,0169-2800,1,07/18/2023
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3182,1,02/22/2012
+remifentanil,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0143-9391,1,06/28/2022
+dexmedetomidine,Pfizer Inc.,,0409-1660,1,04/10/2020
+etomidate,"Caplin Steriles, Ltd.",Fresenius Kabi,65219-445,0,10/05/2022
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-2253,0,02/20/2018
+rocuronium,"Fresenius Kabi USA, LLC",,65219-442,1,02/15/2023
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3178,1,02/22/2012
+carboplatin,Gland Pharma Limited,,54288-165,0,04/28/2023
+promethazine,"XGen Pharmaceuticals DJB, Inc.",,39822-5525,0,11/21/2023
+hydromorphone,"Hospira, Inc., a Pfizer Company",,0409-4264,1,11/01/2017
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-487,0,10/14/2016
+lidocaine,"Fresenius Kabi USA, LLC",,63323-495,0,02/22/2012
+dextrose monohydrate,Baxter Healthcare,,0338-9664,0,02/14/2022
+dextrose monohydrate,B. Braun Medical Inc.,,0264-7510,1,02/14/2022
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-8126,0,02/20/2018
+atropine,"American Regent, Inc.",American Regent,0517-1001,0,01/01/2012
+dextrose monohydrate,Baxter Healthcare,,0338-0078,1,02/14/2022
+"bupivacaine , epinephrine","Fresenius Kabi USA, LLC",Fresenius Kabi,63323-463,0,02/20/2018
+morphine,"Fresenius Kabi USA, LLC",,63323-451,0,10/31/2017
+morphine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6127,0,11/03/2017
+rocuronium,Eugia US LLC,Eugia (Aurobindo),55150-226,0,02/15/2023
+methotrexate,"Hikma Pharmaceuticals USA, Inc.",Thymoorgan,0143-9519,0,03/13/2023
+amino acid,B. Braun Medical Inc.,B. Braun,0264-4500,0,12/08/2020
+methylprednisolone,Eugia US LLC,Eugia (Aurobindo),55150-314,1,12/15/2021
+alglucosidase alfa,Sanofi-Aventis U.S. LLC,,58468-0160,1,12/08/2026
+lidocaine,"Fresenius Kabi USA, LLC",,63323-485,1,02/22/2012
+fentanyl,"Hospira, Inc., a Pfizer Company",,0409-9094,0,01/01/2012
+azacitidine,"Dr. Reddy's Laboratories, Inc.",Dr. Reddy's,43598-305,0,12/18/2020
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1323,1,02/22/2012
+dextrose monohydrate,Baxter Healthcare,,0338-0551,0,02/14/2022
+sodium acetate,"Hospira, Inc., a Pfizer Company",,0409-3299,0,02/03/2016
+ketorolac,Alembic Pharmaceuticals,Alembic,62332-601,0,03/23/2018
+hydromorphone,"Hospira, Inc., a Pfizer Company",,0409-1805,1,11/01/2017
+rocuronium,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-7037,0,02/15/2023
+atropine,Accord Healthcare Inc.,,16729-525,1,01/01/2012
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-285,1,03/23/2018
+heparin,"Hospira, Inc., a Pfizer Company",,0409-2222,0,11/14/2017
+promethazine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-0929,1,11/21/2023
+lidocaine,"Fresenius Kabi USA, LLC",,63323-492,1,02/22/2012
+dexmedetomidine,Pfizer Inc.,,0409-4596,0,04/10/2020
+sodium acetate,Milla Pharmaceuticals,s.m. farmaceutici srl tito –,71357-002,0,02/03/2016
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-483,1,10/14/2016
+bupivacaine,Eugia US LLC,Eugia (Aurobindo),55150-167,0,02/20/2018
+rocuronium,"Meitheal Pharmaceuticals, Inc.",,71288-718,0,02/15/2023
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7922,1,02/14/2022
+lidocaine,B. Braun Medical Inc.,,0264-9594,0,10/25/2017
+azacitidine,Eugia US LLC,Eugia (Aurobindo),55150-393,1,12/22/2020
+dopamine,"Hospira, Inc., a Pfizer Company",,0409-5820,1,11/06/2017
+valproate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-494,1,12/30/2020
+midazolam,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-412,0,04/02/2020
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4279,0,02/22/2012
+ropivacaine,"Somerset Therapeutics, LLC",,70069-061,0,03/23/2018
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2587,1,04/02/2020
+methylprednisolone,Eugia US LLC,Eugia (Aurobindo),55150-313,1,12/15/2021
+sterile water,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6147,1,11/23/2021
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1165,0,02/20/2018
+penicillin g benzathine,Pfizer Inc.,,60793-700,1,04/26/2023
+fentanyl,"Hospira, Inc., a Pfizer Company",,0409-9094,1,01/01/2012
+bupivacaine,Kindos Pharmaceuticals Co. Ltd.,Nanjing King-Friend,71288-723,1,02/20/2018
+methotrexate,"Hikma Pharmaceuticals USA, Inc.",Thymoorgan,0143-9830,1,03/13/2023
+carboplatin,Teyro Labs,teyro labs private,69339-365,0,04/28/2023
+lidocaine,B. Braun Medical Inc.,,0264-9598,0,10/25/2017
+dexmedetomidine,"Somerset Therapeutics, LLC",,70069-758,0,04/10/2020
+midazolam,WG Critical Care,,44567-611,0,04/02/2020
+heparin,"Hospira, Inc., a Pfizer Company",,0409-1005,0,11/14/2017
+carboplatin,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),61703-339,1,04/28/2023
+ropivacaine,Eugia US LLC,Eugia (Aurobindo),55150-201,0,03/23/2018
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1160,0,02/20/2018
+midazolam,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6061,0,04/02/2020
+clindamycin,Baxter Healthcare,,0338-9545,0,03/21/2023
+morphine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6126,0,11/03/2017
+ketorolac,Alembic Pharmaceuticals,Alembic,62332-600,0,03/23/2018
+dexamethasone,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-421,0,02/08/2019
+atropine,"American Regent, Inc.",American Regent,0517-1004,1,01/01/2012
+clindamycin,Baxter Healthcare,Baxter,0338-3410,0,03/21/2023
+dobutamine,Baxter Healthcare,,0338-1075,0,11/06/2017
+carboplatin,"Teva Pharmaceuticals USA, Inc.",Teva,0703-4239,1,04/28/2023
+rocuronium,"Meitheal Pharmaceuticals, Inc.",,71288-700,0,02/15/2023
+carboplatin,Gland Pharma Limited,,54288-167,1,04/28/2023
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4276,0,02/22/2012
+dexmedetomidine,Baxter Healthcare,Baxter,43066-557,0,04/10/2020
+promethazine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-0928,0,11/21/2023
+carboplatin,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),61703-262,1,04/28/2023
+dextrose monohydrate,B. Braun Medical Inc.,,0264-7520,1,03/01/2022
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-1749,0,02/20/2018
+amino acid,Otsuka ICU Medical LLC,,0990-7171,0,12/08/2020
+remifentanil,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0143-9392,1,06/28/2022
+dextrose monohydrate,"Fresenius Kabi USA, LLC",,65219-456,0,02/14/2022
+azacitidine,Accord Healthcare Inc.,Intas/Accord,16729-306,1,12/21/2020
+metronidazole,InfoRLife SA,Hospira (Pfizer),0409-0152,1,01/13/2022
+furosemide,"Meitheal Pharmaceuticals, Inc.",Nanjing King-Friend,71288-205,0,04/07/2020
+sterile water,"Hospira, Inc., a Pfizer Company",,0409-0024,0,11/23/2021
+ropivacaine,InfoRLife SA,,25021-671,0,03/27/2018
+methotrexate,"Teva Pharmaceuticals USA, Inc.",Teva,0703-3678,0,03/13/2023
+ropivacaine,"Somerset Therapeutics, LLC",,70069-061,0,03/23/2018
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-288,1,03/23/2018
+etomidate,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9310,0,10/05/2022
+sodium acetate,"Somerset Therapeutics, LLC",,70069-048,0,02/03/2016
+dexamethasone,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-165,1,02/08/2019
+methylprednisolone,Sagent Pharmaceuticals,,25021-820,0,12/15/2021
+sodium bicarbonate,"Exela Pharma Sciences, LLC",exela pharma sciences,51754-5011,0,07/24/2017
+etomidate,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-903,0,10/05/2022
+"bupivacaine , epinephrine","Fresenius Kabi USA, LLC",Fresenius Kabi,63323-468,0,02/20/2018
+hydromorphone,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2634,0,10/31/2017
+dexmedetomidine,Pfizer Inc.,,0409-1638,0,04/10/2020
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7923,0,02/14/2022
+midazolam,"Avet Pharmaceuticals, Inc.",Gland Pharma,23155-600,0,04/02/2020
+furosemide,Baxter Healthcare,Baxter,36000-283,1,04/07/2020
+dobutamine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2344,0,11/06/2017
+bupivacaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-464,0,02/20/2018
+heparin,Baxter Healthcare,,0338-0431,1,11/14/2017
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-9042,1,02/20/2018
+dexmedetomidine,"Par Health, USA LLC",Par Sterile,42023-186,1,04/10/2020
+furosemide,"Avet Pharmaceuticals, Inc.",Emcure,23155-473,0,04/07/2020
+sodium acetate,Milla Pharmaceuticals,s.m. farmaceutici srl tito –,71357-009,1,02/03/2016
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-481,1,10/14/2016
+carboplatin,Teyro Labs,teyro labs private,69339-364,0,04/28/2023
+ropivacaine,"Somerset Therapeutics, LLC",,70069-064,0,03/23/2018
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-3613,0,02/20/2018
+fentanyl,"Hikma Pharmaceuticals USA, Inc.",,0641-6024,1,12/20/2023
+dextrose monohydrate,B. Braun Medical Inc.,,0264-1510,0,02/14/2022
+bupivacaine,"Somerset Therapeutics, LLC",,70069-752,1,02/20/2018
+furosemide,Gland Pharma Limited,,25021-311,1,04/07/2020
+ropivacaine,Eugia US LLC,Eugia (Aurobindo),55150-196,0,03/23/2018
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-251,1,06/13/2018
+dextrose monohydrate,Baxter Healthcare,,0338-9666,0,02/14/2022
+clindamycin,Baxter Healthcare,,0338-9553,0,03/21/2023
+sterile water,"Hospira, Inc., a Pfizer Company",,0409-4887,0,11/23/2021
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-163,0,02/20/2018
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3178,1,02/22/2012
+carboplatin,Gland Pharma Limited,,54288-166,1,04/28/2023
+ifosfamide,Baxter Healthcare,,10019-925,0,06/12/2026
+dexmedetomidine,Pfizer Inc.,,0409-1174,0,04/10/2020
+amino acid,B. Braun Medical Inc.,B. Braun,0264-4500,0,12/08/2020
+dexmedetomidine,Amneal Pharmaceuticals,Amneal,70121-1388,0,04/10/2020
+carboplatin,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),61703-339,1,04/28/2023
+carboplatin,Eugia US LLC,Eugia (Aurobindo),55150-335,0,04/28/2023
+lidocaine,"Fresenius Kabi USA, LLC",,63323-492,1,02/22/2012
+dextrose monohydrate,B. Braun Medical Inc.,,0264-7520,1,03/01/2022
+dextrose monohydrate,Baxter Healthcare,,0338-0074,1,07/20/2026
+bupivacaine,"Huons Co., Ltd",,73293-0002,1,02/20/2018
+hydromorphone,"Fresenius Kabi USA, LLC",,76045-009,1,10/31/2017
+meperidine,"Hospira, Inc., a Pfizer Company",,0409-1181,0,05/30/2025
+bupivacaine,"Hospira, Inc., a Pfizer Company",,0409-1530,0,02/20/2018
+lorazepam,"Hikma Pharmaceuticals USA, Inc.",,0641-6000,1,09/05/2018
+dexamethasone,"Somerset Therapeutics, LLC",,70069-021,0,02/08/2019
+methotrexate,"Hospira, Inc., a Pfizer Company",,61703-350,0,03/13/2023
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-488,0,10/14/2016
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-9045,1,02/20/2018
+meperidine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6052,0,05/30/2025
+ketorolac,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6043,1,06/06/2018
+methylprednisolone,Amneal Pharmaceuticals,Amneal,70121-1573,1,12/15/2021
+morphine,"Hospira, Inc., a Pfizer Company",,0409-2022,1,10/31/2017
+etomidate,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-902,0,10/05/2022
+methotrexate,"Hospira, Inc., a Pfizer Company",,61703-350,0,03/13/2023
+carboplatin,"Teva Pharmaceuticals USA, Inc.",Teva,0703-4244,1,04/28/2023
+lidocaine,"Amphastar Pharmaceuticals, Inc.",IMS (Amphastar),76329-3390,0,02/22/2012
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7922,1,02/14/2022
+meperidine,"Hospira, Inc., a Pfizer Company",,0409-1178,0,05/30/2025
+dobutamine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2344,1,11/06/2017
+amino acid,Otsuka ICU Medical LLC,,0990-4179,1,12/08/2020
+methylprednisolone,Pfizer Inc.,,0009-0306,0,12/15/2021
+lidocaine,B. Braun Medical Inc.,,0264-9594,0,10/25/2017
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7923,0,02/14/2022
+rocuronium,"Fresenius Kabi USA, LLC",,65219-444,1,02/15/2023
+furosemide,"Avet Pharmaceuticals, Inc.",Emcure,23155-473,0,04/07/2020
+methylprednisolone,Pfizer Inc.,,0009-3073,1,12/15/2021
+atropine,Accord Healthcare Inc.,Intas/Accord,16729-512,1,01/01/2012
+lorazepam,"Fresenius Kabi USA, LLC",Fresenius Kabi,65219-368,1,05/03/2018
+methylprednisolone,Amneal Pharmaceuticals,Amneal,70121-1573,0,12/15/2021
+morphine,"Hikma Pharmaceuticals USA, Inc.",,0641-6039,0,11/03/2017
+ketorolac,Gland Pharma Limited,,25021-701,0,03/23/2018
+metronidazole,InfoRLife SA,,25021-131,1,01/13/2022
+morphine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3815,1,10/31/2017
+dexmedetomidine,Pfizer Inc.,,0409-1454,0,04/10/2020
+remifentanil,"Mylan Institutional, a Viatris Company",,72078-036,0,06/28/2022
+furosemide,"Meitheal Pharmaceuticals, Inc.",Nanjing King-Friend,71288-203,0,04/07/2020
+midazolam,"Fresenius Kabi USA, LLC",Fresenius Kabi,76045-211,1,04/02/2020
+rocuronium,Sagent Pharmaceuticals,,25021-687,0,02/15/2023
+sodium bicarbonate,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-5555,1,03/01/2017
+lorazepam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1985,1,05/03/2018
+lidocaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-4276,0,02/22/2012
+dextrose monohydrate,Baxter Healthcare,,0338-0017,0,02/14/2022
+rocuronium,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-426,0,02/15/2023
+midazolam,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-412,1,04/02/2020
+hydromorphone,"Teva Pharmaceuticals USA, Inc.",Hospira (Pfizer),0703-0113,0,11/01/2017
+methylprednisolone,Pfizer Inc.,,0009-3475,0,12/15/2021
+atropine,Accord Healthcare Inc.,Intas/Accord,16729-484,1,01/01/2020
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-287,1,03/23/2018
+midazolam,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-411,1,04/02/2020
+promethazine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0641-6082,0,11/21/2023
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-288,0,03/23/2018
+penicillin g benzathine,Pfizer Inc.,,60793-701,1,04/26/2023
+ifosfamide,Baxter Healthcare,,0338-3993,0,06/12/2026
+bupivacaine,"Somerset Therapeutics, LLC",,70069-753,1,02/20/2018
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-286,0,03/23/2018
+ropivacaine,"Fresenius Kabi USA, LLC",,65219-632,0,03/23/2018
+fentanyl,"Hikma Pharmaceuticals USA, Inc.",,0641-6027,0,12/20/2023
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-165,0,02/20/2018
+sodium bicarbonate,"Exela Pharma Sciences, LLC",exela pharma sciences,51754-5001,0,07/24/2017
+furosemide,"Hospira, Inc., a Pfizer Company",,0409-6102,0,04/07/2020
+bupivacaine,"Fresenius Kabi USA, LLC",,63323-465,0,02/20/2018
+methotrexate,"Hospira, Inc., a Pfizer Company",,61703-161,1,03/13/2023
+bupivacaine,Eugia US LLC,Eugia (Aurobindo),55150-171,0,02/20/2018
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-285,1,03/23/2018
+promethazine,"XGen Pharmaceuticals DJB, Inc.",,39822-5550,1,11/21/2023
+lidocaine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-201,0,02/22/2012
+bupivacaine,Eugia US LLC,Eugia (Aurobindo),55150-168,0,02/20/2018
+lorazepam,"Hikma Pharmaceuticals USA, Inc.",,0641-6047,1,05/03/2018
+atropine,"Fresenius Kabi USA, LLC",,63323-580,1,01/01/2012
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1159,0,02/20/2018
+morphine,"Hikma Pharmaceuticals USA, Inc.",,0641-6040,0,11/03/2017
+bupivacaine,Aspiro Pharma Limited,Aspiro/Hetero,31722-277,0,02/20/2018
+morphine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6125,0,11/03/2017
+amino acid,Baxter Healthcare,Baxter,0338-1130,0,12/08/2020
+atropine,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6251,0,12/20/2023
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-255,1,06/13/2018
+clindamycin,Sandoz Inc.,Sandoz,0781-3290,1,03/21/2023
+rocuronium,Eugia US LLC,Eugia (Aurobindo),55150-225,1,02/15/2023
+dexmedetomidine,Gland Pharma Limited,Dr. Reddy's,43598-975,0,04/10/2020
+midazolam,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-412,0,04/02/2020
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2308,0,04/02/2020
+propranolol,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9872,1,10/31/2023
+dexamethasone,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-516,0,02/08/2019
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-1752,1,02/20/2018
+morphine,"Hospira, Inc., a Pfizer Company",,0409-1896,1,10/31/2017
+carboplatin,"Teva Pharmaceuticals USA, Inc.",Teva,0703-4248,1,04/28/2023
+dexmedetomidine,Eugia US LLC,Eugia (Aurobindo),55150-296,0,04/10/2020
+clindamycin,Pfizer Inc.,,0009-0870,1,03/21/2023
+azacitidine,Armas Pharmaceuticals Inc,shilpa medicare,72485-201,1,12/18/2020
+dexmedetomidine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-421,1,04/10/2020
+sodium acetate,"Hospira, Inc., a Pfizer Company",,0409-7299,0,02/03/2016
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2308,0,04/02/2020
+dopamine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9254,0,11/06/2017
+dexmedetomidine,"Par Health, USA LLC",Par Sterile,42023-187,1,04/10/2020
+remifentanil,"Mylan Institutional, a Viatris Company",,72078-034,0,06/28/2022
+morphine,"Amphastar Pharmaceuticals, Inc.",IMS (Amphastar),76329-1912,0,12/06/2018
+dexamethasone,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6145,0,02/08/2019
+rocuronium,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-5160,0,02/15/2023
+methotrexate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-122,0,03/13/2023
+dextrose monohydrate,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-824,0,03/01/2022
+dexmedetomidine,HQ Specialty Pharma,,44567-603,0,04/10/2020
+sodium acetate,"Somerset Therapeutics, LLC",,70069-047,0,02/03/2016
+methylprednisolone,Pfizer Inc.,,0009-0274,1,12/15/2021
+penicillin g benzathine,Pfizer Inc.,,60793-702,1,04/26/2023
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7930,1,03/01/2022
+ropivacaine,"Somerset Therapeutics, LLC",,70069-064,0,03/23/2018
+etomidate,Eugia US LLC,Eugia (Aurobindo),55150-221,1,10/05/2022
+bupivacaine,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1165,0,02/20/2018
+furosemide,Gland Pharma Limited,,25021-311,1,04/07/2020
+dextrose monohydrate,B. Braun Medical Inc.,,0264-1510,0,02/14/2022
+sufentanil,"Hikma Pharmaceuticals USA, Inc.",,17478-050,1,05/03/2022
+morphine,Piramal Critical Care Inc.,,66794-160,1,10/31/2017
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3182,1,02/22/2012
+dexmedetomidine,"Fresenius Kabi USA, LLC",,63323-671,1,04/10/2020
+ropivacaine,"Somerset Therapeutics, LLC",,70069-064,0,03/23/2018
+dexmedetomidine,"Azurity Pharmaceuticals, Inc",,52536-125,0,04/10/2020
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-285,1,03/23/2018
+azacitidine,"Meitheal Pharmaceuticals, Inc.",Nanjing King-Friend,71288-115,0,12/18/2020
+olipudase alfa-rpcp,Sanofi-Aventis U.S. LLC,,58468-0051,1,11/16/2026
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-286,0,03/23/2018
+ropivacaine,Eugia US LLC,Eugia (Aurobindo),55150-198,0,03/23/2018
+carboplatin,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),61703-150,1,04/28/2023
+ropivacaine,InfoRLife SA,,25021-652,0,03/27/2018
+ketorolac,Sagent Pharmaceuticals,,25021-701,1,03/26/2018
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-1755,0,02/20/2018
+etomidate,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),72572-160,0,10/05/2022
+bupivacaine,Kindos Pharmaceuticals Co. Ltd.,Nanjing King-Friend,71288-726,1,02/20/2018
+ropivacaine,Eugia US LLC,Eugia (Aurobindo),55150-197,0,03/23/2018
+fentanyl,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-806,0,01/01/2012
+azacitidine,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-771,1,12/18/2020
+hydromorphone,"Fresenius Kabi USA, LLC",,63323-853,0,10/31/2017
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-482,0,10/14/2016
+promethazine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0641-6083,0,11/21/2023
+rocuronium,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3189,0,02/15/2023
+hydromorphone,"Hikma Pharmaceuticals USA, Inc.",,0641-0121,0,11/03/2017
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3178,1,02/22/2012
+bupivacaine,Eugia US LLC,Eugia (Aurobindo),55150-169,0,02/20/2018
+dexmedetomidine,"Somerset Therapeutics, LLC",,70069-759,0,04/10/2020
+furosemide,"Fresenius Kabi USA, LLC",,63323-280,1,04/07/2020
+clindamycin,Baxter Healthcare,,0338-9549,1,03/21/2023
+sodium bicarbonate,Long Grove Pharmaceuticals LLC,,81298-7620,0,03/01/2017
+lidocaine,Anthea Pharma,,83634-651,0,02/22/2012
+lidocaine,"Fresenius Kabi USA, LLC",,63323-208,1,02/22/2012
+rocuronium,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-228,0,02/15/2023
+hydroxocobalamin,BTG International Inc.,,50633-310,1,11/04/2024
+dexamethasone,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-420,0,02/08/2019
+sterile water,"Hospira, Inc., a Pfizer Company",,0409-3977,0,12/03/2021
+hydromorphone,"Fresenius Kabi USA, LLC",,76045-121,0,11/01/2017
+sterile water,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-185,1,11/23/2021
+metronidazole,Gland Pharma Limited,Gland Pharma,47335-993,1,01/13/2022
+dexmedetomidine,"Azurity Pharmaceuticals, Inc",,52536-126,0,04/10/2020
+remifentanil,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-725,0,06/28/2022
+ketorolac,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-3796,1,03/26/2018
+dextrose monohydrate,B. Braun Medical Inc.,,0264-7520,1,03/01/2022
+bupivacaine,ONESOURCE SPECIALTY PTE LTD,,72266-263,0,02/20/2018
+ketorolac,Gland Pharma Limited,,72266-118,0,06/06/2018
+sterile water,"Hospira, Inc., a Pfizer Company",,0409-4887,0,11/23/2021
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7922,1,02/14/2022
+"bupivacaine , epinephrine","Hospira, Inc., a Pfizer Company",,0409-1541,0,02/20/2018
+methotrexate,"Teva Pharmaceuticals USA, Inc.",Teva,0703-3671,0,03/13/2023
+lidocaine,"Fresenius Kabi USA, LLC",,63323-492,0,02/22/2012
+dexmedetomidine,"Mylan Institutional, a Viatris Company",Mylan Laboratories India,67457-924,0,04/10/2020
+ropivacaine,"Somerset Therapeutics, LLC",,70069-063,0,03/23/2018
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-256,1,06/13/2018
+dobutamine,Baxter Healthcare,,0338-1077,0,11/06/2017
+amino acid,Baxter Healthcare,,0338-0644,1,12/08/2020
+methylprednisolone,"Par Health, USA LLC",,42023-240,1,06/16/2022
+lidocaine,"Fresenius Kabi USA, LLC",,63323-493,1,02/22/2012
+dexmedetomidine,"Fresenius Kabi USA, LLC",,63323-671,1,04/10/2020
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2596,0,04/02/2020
+furosemide,"Meitheal Pharmaceuticals, Inc.",Nanjing King-Friend,71288-203,0,04/07/2020
+promethazine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0641-1495,1,11/21/2023
+lorazepam,"Hikma Pharmaceuticals USA, Inc.",,0641-6046,1,09/05/2018
+dopamine,"Hospira, Inc., a Pfizer Company",,0409-9104,1,11/06/2017
+lidocaine,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9594,0,06/13/2018
+etomidate,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9311,0,10/05/2022
+morphine,"Hospira, Inc., a Pfizer Company",,0409-1890,0,10/31/2017
+dextrose monohydrate,Otsuka ICU Medical LLC,,0990-7922,1,02/14/2022
+sodium bicarbonate,"Amphastar Pharmaceuticals, Inc.",IMS (Amphastar),76329-3352,1,03/01/2017
+lidocaine,"Fresenius Kabi USA, LLC",,63323-495,0,02/22/2012
+dextrose monohydrate,Baxter Healthcare,,0338-0017,1,02/14/2022
+sodium acetate,"Hikma Pharmaceuticals USA, Inc.",Hikma US,0641-6261,0,02/03/2016
+midazolam,"Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-2305,1,04/02/2020
+rocuronium,Baxter Healthcare,Baxter,43066-007,0,02/15/2023
+liraglutide,"Meitheal Pharmaceuticals, Inc.",Nanjing King-Friend,71288-563,0,07/18/2023
+furosemide,"Avet Pharmaceuticals, Inc.",Emcure,23155-473,0,04/07/2020
+dexamethasone,"Fresenius Kabi USA, LLC",Fresenius Kabi,76045-210,0,02/08/2019
+"epinephrine , lidocaine","Fresenius Kabi USA, LLC",,63323-482,1,10/14/2016
+atropine,"Hospira, Inc., a Pfizer Company",,0409-9630,1,01/01/2012
+dexmedetomidine,Amneal Pharmaceuticals,Amneal,70121-1388,0,04/10/2020
+"epinephrine , lidocaine","Hospira, Inc., a Pfizer Company",Hospira (Pfizer),0409-1209,1,02/22/2012
+sterile water,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-185,0,11/23/2021
+morphine,"Fresenius Kabi USA, LLC",,63323-455,1,10/31/2017
+hydromorphone,"Teva Pharmaceuticals USA, Inc.",Hospira (Pfizer),0703-0110,1,11/01/2017
+dextrose monohydrate,"Fresenius Kabi USA, LLC",,65219-460,1,02/14/2022
+ropivacaine,"Somerset Therapeutics, LLC",,70069-062,0,03/23/2018
+atropine,"Somerset Therapeutics, LLC",,70069-481,0,01/01/2012
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-285,1,03/23/2018
+remifentanil,"Fresenius Kabi USA, LLC",Fresenius Kabi,63323-723,0,06/28/2022
+lidocaine,Anthea Pharma,,83634-651,0,02/22/2012
+ropivacaine,"Fresenius Kabi USA, LLC",,63323-285,0,03/23/2018
+dopamine,Baxter Healthcare,,0338-1007,0,11/06/2017
+sterile water,"Hospira, Inc., a Pfizer Company",,0409-4887,0,11/23/2021
+hydromorphone,"Fresenius Kabi USA, LLC",,76045-010,1,11/01/2017
+rocuronium,"Hikma Pharmaceuticals USA, Inc.",Hikma Farmaceutica (Portugal),0143-9251,0,02/15/2023
+lidocaine,Eugia US LLC,Eugia (Aurobindo),55150-164,1,02/20/2018
+ketorolac,Gland Pharma Limited,,72266-119,0,06/06/2018

@@ -1,0 +1,121 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,graphicx,array}
+\usepackage[hidelinks]{hyperref}
+\usepackage[font=small,labelfont=bf]{caption}
+\graphicspath{{./}{../docs/}}
+\title{\textbf{Stock or a shared backup line?}\\[2pt]\large Protecting 39 injectable drugs from shortages under one budget}
+\author{Muatasem Hadi\\\small Master's student in Industrial Engineering, Telkom University, Bandung, Indonesia}
+\date{\small Working paper, December 2026. Not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Models of drug shortages usually protect one drug at a time, although one plant makes many. This paper plans protection for 39 injectables that are now short in the United States, using drug-maker pairs read or inferred from 2,960 public labels. One yearly budget is split between stock for each drug, backup lines that several drugs share, and quality upgrades at plants. A mixed-integer program chooses the plan from sampled failures, and a separate month-by-month simulator scores it on failures it has not seen. With a budget of 10\% of yearly drug spending, equal stock for every drug leaves 2.8\% of demand unmet and the joint plan 1.1\%. That is 42\% less than six months of stock for every drug, which costs 18\%. The gain comes from sharing the line. Knowing that plant stops hit several drugs at once changes the plan very little. At a budget of 5\% the gain vanishes if the line costs four times more, approvals cost three times more, or the line needs a year to start; at 10\% it shrinks but remains. Line and approval costs come from one published cancer drug, and prices, market shares and plant sites are assumed. The results show which measure deserves study, not what an agency should buy.
+\end{abstract}
+
+\section{Introduction}
+Most injectable shortages are explained by manufacturing quality, and buyers cannot see or reward quality \cite{woodcock}*. Shortages also gather in few places: a study of the United States linked 4,741 shortages in 2015--2020 to 136 plants \cite{lee}*. When a tornado hit one plant, its products overlapped with 21 in the portfolio of a single non-profit supplier \cite{civica}.
+
+Governments often answer with stock. Germany requires a six-month reserve, and one evaluation estimates that such a reserve would prevent about 70\% of shortages there \cite{gandjour}. Stock is simple, but every drug needs its own. A backup line is costly but can serve whichever drug is short. I ask how a fixed budget should be split between them, and how much is lost by planning each drug alone.
+
+\paragraph{Related work.}
+References marked * were read only as abstracts. Tucker et al.\ \cite{tucker19} find that a profit-maximising maker of one cancer drug holds no stock and accepts about 11\% expected shortage. Tucker and Daskin \cite{tucker22} give a closed-form reliability model of one drug; a lean chain misses 10\% of demand. Sabogal-De La Pava et al.\ \cite{sabogal} add a priced choice of plant quality, again for one drug. L\"ucker and Seifert \cite{lucker}* trade stock against backup capacity in one pharmaceutical firm. Several products appear in general theory: Simchi-Levi et al.\ \cite{simchi}* combine flexible plants with stock against the worst plant failure, and Saghafian and Van Oyen \cite{saghafian}* ask which suppliers deserve flexible backup. Both ideas are close to this one. Blossey et al.\ \cite{blossey}* use flexibility against uncertain drug demand rather than plant failure. I found no drug-shortage model that chooses stock, shared backup lines and quality upgrades for many drugs under one budget. That describes my search; it does not prove that none exists.
+
+\section{Data}
+All tables come from the public openFDA service \cite{openfda}, downloaded on 24 December 2026. FDA does not validate these data for such use and has no part in this work.
+
+\paragraph{Who makes what.} The label of a generic injectable often says ``Manufactured by''. I read this text on 2,960 labels covering 337 drugs, leaving out repackagers. The maker is named on 1,764 labels. On 597 it is inferred because a large seller is taken to make its own product, and on 599 it is unknown. A check by eye of 25 random named labels found no error. Ten of 142 makers hold 55\% of the known drug-maker pairs (Figure~\ref{fig:data}a). Of 60 drugs that have two or more sellers and all makers known, 19 have fewer makers than sellers, and three rest on a single maker. The labels rarely identify which plant of a company made the drug.
+
+\paragraph{How often one failure hits several drugs.} Among 441 quality recalls of injectables by firms with approved products since 2015, 10\% covered more than one drug. The share is 21\% (95\% interval 14--27) when the cause was process-wide, such as lack of sterility assurance, and 5\% when it was specific to a product. Joining one firm's recalls within 30 days gives 26\% and 16\% (Figure~\ref{fig:data}b). In these joined process-wide events, 53\% of the affected drugs were hit together with another. A recall is not a plant shutdown, so this is only a proxy.
+
+\paragraph{Do shortages cluster by seller?} Drugs are short together at the same seller 1.40 times as often as in random shuffles within each drug ($p<0.001$). Without the largest seller the ratio is 1.14 ($p=0.16$), so the evidence is weak (Figure~\ref{fig:data}c).
+
+\begin{figure}[t]\centering\includegraphics[width=.92\linewidth]{shared_makers.png}
+\caption{Generic injectables in the United States. (a) Drugs per maker; hatched parts are inferred from the seller. (b) Recalls that cover more than one drug, with bootstrap intervals. (c) Pairs of drugs short at the same seller, relative to random shuffles.}\label{fig:data}\end{figure}
+
+\section{Model}
+\paragraph{Setting.} The set holds 39 of the 47 injectables with a limited or unavailable product; seven had no matching generic label and two records are the same drug. They form 272 drug-maker pairs. A maker's drugs are split at random into plants of at most eight, which gives 100 plants. Every drug has the same price and demand. Market shares fall as one over the maker's rank by portfolio size.
+
+\paragraph{Failures.} Each drug-maker pair can lose its ingredient supplier, its plant or its line, with exponential times from \cite{tucker22} (Table~\ref{tab:par}). A share of 0.53 of plant stops hits every drug in the plant and the rest hit one drug, so the risk of a single drug does not depend on this share. If $\ell_{it}$ is the share of drug $i$'s supply lost in month $t$ and other makers can add 20\% to their output, the deficit is $\max(0,1.2\,\ell_{it}-0.2)$.
+
+\paragraph{Decisions.} Stock $s_i\ge0$ in months of demand; approval $q_i\in\{0,1\}$ of drug $i$ on a backup line; capacity $c_g$ of line $g$, zero or at least one drug's full demand; and upgrade $x_p\in\{0,1\}$ of plant $p$. Penicillin has its own line, as US rules require its separation \cite{cfr}, and so do the five cancer drugs, which I keep apart as a precaution. A backup line starts three months after a deficit begins and can itself fail, as can its ingredient supply. With $\lambda_{it}$ the deficit, $a_{ipt}$ the part that an upgrade of plant $p$ avoids, $y_{it}$ backup output, $z_{it}$ stock used, $I_{it}$ stock in hand and $u_{it}$ unmet demand, all over sampled months,
+\begin{align}
+\min\;& \textstyle\sum_{i,t}u_{it}\\
+\text{s.t. }& u_{it}+y_{it}+z_{it}\ge \lambda_{it}-\textstyle\sum_p a_{ipt}x_p,\qquad z_{it}\le I_{it}\le s_i,\\
+& y_{it}\le \lambda_{it}q_i,\qquad \textstyle\sum_{i\in g}y_{it}\le c_g,\\
+& h\textstyle\sum_i s_i+k\sum_g c_g+f\sum_i q_i+\sum_p e_p x_p\le B .
+\end{align}
+Stock is rebuilt between deficits at a quarter of a month's demand per month. Unmet demand counts equally for all drugs.
+
+\begin{table}[h]\centering\small
+\caption{Inputs. Costs are per year; ``sales'' means the yearly sales of one drug.}\label{tab:par}
+\begin{tabular}{>{\raggedright}p{5.6cm}>{\raggedright}p{5.2cm}>{\raggedright\arraybackslash}p{4.2cm}}\toprule
+Input & Value & Source\\\midrule
+Ingredient supplier: failure, repair & 17.3 years, 1.2 years & \cite{tucker22}\\
+Plant: failure, repair & 28.2 years, 0.8 years & \cite{tucker22}\\
+Line: failure, repair & 8.5 years, 0.08 years & \cite{tucker22}\\
+Holding stock & 36\% of its value & \cite{tucker19}\\
+Backup capacity for one drug's demand & 19.5\% of sales & plant and line cost of vincristine \cite{tucker19}\\
+Approval of one drug on a line & 6.6\% of sales & supplier cost of vincristine \cite{tucker19}\\
+Shared part of plant stops & 0.53 & recalls, Section 2\\
+Extra output of other makers & 20\% & assumed\\
+Start of backup line & 3 months & assumed\\
+Quality upgrade & halves plant and line stops for 5\% of the plant's sales & halving as in \cite{tucker22}; cost assumed\\
+Prices, demand, market shares, plant sites & see text & assumed\\\bottomrule\end{tabular}\end{table}
+
+\paragraph{Solution and scoring.} The program is solved without the yes/no restriction on four samples of 200 years. The plans are averaged, and the cut-off for yes/no choices and the line size are picked on a separate sample. Every plan is then scored by a simulator that decides month by month without seeing the future, on 200 other histories of 20 years. Intervals cover this sampling only, not errors in the inputs. As a check, the simulator gives 10\% unmet demand for one maker without protection, the published value \cite{tucker22}.
+
+\section{Results}
+\paragraph{Main result.} Without protection 5.6\% of demand is unmet. Table~\ref{tab:res} and Figure~\ref{fig:plans}a compare plans at equal cost. At 2\% of spending a line is too expensive and nothing is gained. At 5\% the joint plan cuts unmet demand by 24\%, and at 10\% by 59\%. At 10\% it leaves 42\% less unmet than six months of stock for every drug, which costs 18\%. The worst 5\% of years improve as well: at 10\%, unmet demand in those years is 4.9\% instead of 8.5\%.
+
+\begin{table}[h]\centering\small
+\caption{Unmet demand (\%) with 95\% sampling intervals. Budget as a share of yearly drug spending.}\label{tab:res}
+\setlength{\tabcolsep}{4.5pt}\begin{tabular}{rccccc}\toprule
+ & & & & Drugs on & Line capacity: ordinary,\\[-1pt]
+Budget & Equal stock & Each drug alone & Joint plan & a line & cancer, penicillin\\\midrule
+2\% & 4.41 (4.30--4.53) & 4.41 (4.30--4.53) & 4.44 (4.32--4.55) & 0 & none\\
+5\% & 3.60 (3.50--3.71) & 3.60 (3.50--3.71) & 2.75 (2.67--2.83) & 17 & 1.8, --, --\\
+10\% & 2.76 (2.66--2.86) & 2.76 (2.66--2.86) & 1.13 (1.07--1.18) & 34 & 2.6, 1.0, --\\
+15\% & 2.19 (2.10--2.28) & 1.94 (1.86--2.01) & 0.36 (0.33--0.39) & 39 & 3.9, 1.5, 1.0\\
+18\% & 1.93 (1.84--2.01) & 1.44 (1.38--1.50) & 0.24 (0.21--0.26) & 39 & 3.5, 1.5, 1.0\\
+\bottomrule\end{tabular}\end{table}
+
+\paragraph{What the plan buys.} At 5\%, three quarters of the money goes to one ordinary line that can replace 1.8 drugs' full demand and is approved for 17 drugs. Most of these have few makers. At 10\% a line for cancer drugs is added and 34 drugs are approved. A drug planned alone cannot afford a line, so up to 10\% separate planning ends in the same equal stock.
+
+\paragraph{Sharing the line, not modelling shared failures.} I expected that ignoring shared plant stops would be costly. It is not. Plans made as if every stop hit one drug do as well, within 0.1 points at every budget. Even if all plant stops are shared, the results are 2.79\% with this knowledge and 2.78\% without it, at a budget of 5\%. Shared stops do make bad years worse, but the best response is nearly the same: a line that any of the drugs can use.
+
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{plans.png}
+\caption{(a) Unmet demand by plan and budget. (b) Joint plan against equal stock when one assumption changes. Some cases were run only at 5\%.}\label{fig:plans}\end{figure}
+
+\paragraph{When the gain disappears.} Figure~\ref{fig:plans}b changes one assumption at a time. At 5\% almost nothing is left if the line costs four times more (1\% less unmet), if approvals cost three times more (1\%) or if the line needs a year to start (2\%). At 10\% the gain in these cases is 27\%, 10\% and 15\%. In those three cases, however, the joint plan at 10\% no longer beats six months of stock for every drug. If ordinary drugs need three separate lines, the gain falls from 24\% to 19\% at 5\% and from 59\% to 54\% at 10\%.
+
+\paragraph{Quality upgrades.} At the assumed cost of 5\% of plant sales, no plan buys an upgrade. In the cost sweep at a budget of 5\% they enter at 1\% of sales, not at 2\%. One reason is that an upgrade does not touch ingredient supply, the largest source of failure in these inputs.
+
+\section{Discussion}
+Stock protects one drug for a limited time, while an idle line protects whichever drug is short for as long as needed. With many drugs that each fail rarely, a small shared capacity goes a long way. This is the familiar benefit of pooling. The contribution here is to size it for real drug-maker structures and to show which costs decide it.
+
+\paragraph{Limitations.}
+(i) Line and approval costs are ratios from one low-volume cancer drug; they decide the result and need real quotes. (ii) Prices and demand are equal for all drugs, so a cheap, high-volume drug such as a saline solution is badly represented. (iii) Labels give the company, not the plant, and part of the makers are inferred or unknown. Branded products are missing. (iv) Failure rates come from generic cancer drugs and are applied to all. (v) Real lines differ in vials, syringes and bags, and switching between drugs takes time that is not modelled. (vi) Months of demand are counted, not patients; a missing anaesthetic and a missing vitamin weigh the same. (vii) The plans are good, not proven optimal: the estimated bound at 5\% is 2.5\% unmet against 2.8\% achieved. (viii) The two theoretical papers closest to this work \cite{simchi,saghafian} were read only as abstracts, so the novelty claim is limited to drug shortages.
+
+\section{Conclusion}
+For this set of drugs and these inputs, a budget of 5--10\% of drug spending protects patients better when part of it pays for a shared backup line than when all of it buys stock. The next step is not a better algorithm but better costs: what a flexible sterile line and one approval cost, and how fast such a line can start.
+
+\paragraph{Code and data.} \url{https://github.com/Muat01/medicine-shortage-planner}. Every number above is produced by the code there, and tests compare the main ones with the results. The work was prepared with an AI assistant (Claude), including code, searches and drafting.
+
+\begin{thebibliography}{99}\small
+\bibitem{woodcock} J. Woodcock, M. Wosinska. Economic and technological drivers of generic sterile injectable drug shortages. \emph{Clinical Pharmacology \& Therapeutics}, 2012. \href{https://doi.org/10.1038/clpt.2012.220}{doi:10.1038/clpt.2012.220}
+\bibitem{lee} H. S. Lee, J. Lee, I. J. Noh, B. R. Staats. Learning in recovery from disruption: empirical evidence from the U.S. drug shortages. \emph{Management Science}, 2026. \href{https://doi.org/10.1287/mnsc.2024.08337}{doi:10.1287/mnsc.2024.08337}
+\bibitem{civica} A. Coukell, Civica. Testimony to the US Senate Committee on Finance, December 2023. \href{https://www.finance.senate.gov/imo/media/doc/1205_coukell_testimony.pdf}{finance.senate.gov}
+\bibitem{gandjour} A. Gandjour. The cost-effectiveness of inventory reserves for preventing drug shortages in Germany. \emph{Scientific Reports}, 2026. \href{https://doi.org/10.1038/s41598-026-53010-8}{doi:10.1038/s41598-026-53010-8}
+\bibitem{tucker19} E. L. Tucker, M. S. Daskin, B. V. Sweet, W. J. Hopp. Incentivizing resilient supply chain design to prevent drug shortages: policy analysis using two- and multi-stage stochastic programs. \emph{IISE Transactions}, 2019; read as Chapter II of E. L. Tucker's thesis, University of Michigan. \href{https://doi.org/10.1080/24725854.2019.1646441}{doi:10.1080/24725854.2019.1646441}
+\bibitem{tucker22} E. L. Tucker, M. S. Daskin. Pharmaceutical supply chain reliability and effects on drug shortages. \emph{Computers \& Industrial Engineering}, 2022; read as arXiv:2107.09167. \href{https://doi.org/10.1016/j.cie.2022.108258}{doi:10.1016/j.cie.2022.108258}
+\bibitem{sabogal} M. L. Sabogal-De La Pava, E. L. Tucker, Y. Song. When shortages lead to export restrictions: a computational study. Preprint, 2026. \href{https://arxiv.org/abs/2606.00896}{arXiv:2606.00896}
+\bibitem{lucker} F. L\"ucker, R. W. Seifert. Building up resilience in a pharmaceutical supply chain through inventory, dual sourcing and agility capacity. \emph{Omega}, 2017. \href{https://doi.org/10.1016/j.omega.2017.01.001}{doi:10.1016/j.omega.2017.01.001}
+\bibitem{simchi} D. Simchi-Levi, H. Wang, Y. Wei. Increasing supply chain robustness through process flexibility and inventory. \emph{Production and Operations Management} 27(8), 2018. \href{https://doi.org/10.1111/poms.12887}{doi:10.1111/poms.12887}
+\bibitem{saghafian} S. Saghafian, M. P. Van Oyen. Compensating for dynamic supply disruptions: backup flexibility design. \emph{Operations Research}, 2016. \href{https://doi.org/10.1287/opre.2016.1478}{doi:10.1287/opre.2016.1478}
+\bibitem{blossey} G. Blossey, G. J. Hahn, A. Koberstein. Preventing drug shortages through improved demand fulfillment: the untapped potential of postponement and flexibility. \emph{International Journal of Production Economics}, 2026. \href{https://doi.org/10.1016/j.ijpe.2025.109902}{doi:10.1016/j.ijpe.2025.109902}
+\bibitem{openfda} US Food and Drug Administration. openFDA drug endpoints: labeling, NDC directory, drug shortages, recall enforcement reports. \href{https://open.fda.gov/}{open.fda.gov}
+\bibitem{cfr} US Code of Federal Regulations, 21 CFR 211.42(d).
+\end{thebibliography}
+\end{document}
